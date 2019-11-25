@@ -8,7 +8,9 @@ Byrja á notkunartilvikum
 Byrja á stöðuritum
 Byrja á útlitshönnun á wire-frame með happy path
 Byrja á kröfulista til viðmóts, með virknikröfum og nytsemis- og notendaupplifunarkröfum
+Setja upp vinnuskjal
 
 25/11/2019 11:20 - Daníel, Róbert - Byrja á klasarit
+25/11/2019 11:00 - Alexander - Byrja á að setja upp vinnuskjal og byrja á kröfulista
 
 Samantekt á hvað var gert þennan dag:
