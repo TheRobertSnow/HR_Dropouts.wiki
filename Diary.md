@@ -40,4 +40,6 @@ _26/11/2019 14:00_ - Arnar, Bergur - Notendahópagreining kláruð, Byrjað að 
 _26/11/2019 14:11_ - Daníel, Róbert - Byrja á hönnun á viðmóti.  
 _26/11/2019 15:25_ - Arnar, Bergur - Stöðurit klárað.  
 _26/11/2019 15:30_ - Alexander, Arnar - skipuleggja og vinna í uppsetningu skýrslu.  
-_26/11/2019 16:30_ - Arnar, Bergur - Byrjað í að skipuleggja og hanna wire-frame.  
+_26/11/2019 16:30_ - Arnar, Bergur - Byrjað í að skipuleggja og hanna wire-frame. 
+
+**Samantekt á hvað var gert þennan dag:** 
