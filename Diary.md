@@ -43,10 +43,17 @@ _26/11/2019 15:30_ - Alexander, Arnar - skipuleggja og vinna í uppsetningu ský
 _26/11/2019 16:30_ - Arnar, Bergur - Byrjað í að skipuleggja og hanna wire-frame. 
 
 **Samantekt á hvað var gert þennan dag:** 
-Notendahópagreining kláruð
-Unnið í kröfulista
-A notendatilvik skilgreind
-Klasarit endurhannað
-Hannað stöðurit
-Unnið í skýrslu og gert efnisyfirlit og inngang
-Byrjað að skipuleggja wire-frame
+* Notendahópagreining kláruð
+* Unnið í kröfulista
+* A notendatilvik skilgreind
+* Klasarit endurhannað
+* Hannað stöðurit
+* Unnið í skýrslu og gert efnisyfirlit og inngang
+* Byrjað að skipuleggja wire-frame
+
+## 27. Nov
+**Markmið dagsins:**
+* Klára klasarit(í forgangi)
+* Setja upp wiki fyrir stöðurit(halda utan um framtíðar breytingar)
+* Halda áfram með kröfulista
+* 
