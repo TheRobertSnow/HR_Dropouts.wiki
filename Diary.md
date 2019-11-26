@@ -20,8 +20,16 @@
 
 **Samantekt á hvað var gert þennan dag:**
 * Klasarit langt komið, teiknað upp struktúr
-* Notendahópagreining langt komin
+* Notendahópagreining kláruð
 * Sett upp A og B kröfur í kröfulista
 * Sett upp vinnuskjal
 ## 26. Nov
+**Markmið dagsins:**
+* Halda áfram með klasarit
+* Halda áfram með notkunartilvik
+* Byrja á stöðuritum
+* Byrja á útlitshönnun á wire-frame með happy path
+* Byrja á kröfulista til viðmóts, með virknikröfum og nytsemis- og notendaupplifunarkröfum
+* Setja upp vinnuskjal
 26/11/2019 9:13 - Róbert - Klára samantekt á klösum fyrir klasarit.
+26/11/2019 9:55 - Alexander- 
