@@ -1,6 +1,7 @@
 # Dagbók - Verklegt námskeið 1 - T-113-VLN1
 ## Yfirlit
-[25. Nov](#25-nov)
+[25. Nov](#25-nov)  
+[26. Nov](#26-nov)
 ## 25. Nov
 Markmið dagsins:
 * Byrja á klasariti
