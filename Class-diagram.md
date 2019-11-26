@@ -1,2 +1,2 @@
 # Class diagram
-![something](https://imgur.com/0MKlDmm "First conclusion")
+![something](https://i.imgur.com/0MKlDmm.jpg "First conclusion")
