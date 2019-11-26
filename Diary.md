@@ -49,3 +49,4 @@ A notendatilvik skilgreind
 Klasarit endurhannað
 Hannað stöðurit
 Unnið í skýrslu og gert efnisyfirlit og inngang
+Byrjað að skipuleggja wire-frame
