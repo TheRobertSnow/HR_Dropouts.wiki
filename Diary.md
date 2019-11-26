@@ -3,7 +3,7 @@
 [25. Nov](#25-nov)  
 [26. Nov](#26-nov)
 ## 25. Nov
-Markmið dagsins:
+**Markmið dagsins:**
 * Byrja á klasariti
 * Gera notendahópagreiningu
 * Byrja á notkunartilvikum
@@ -18,7 +18,7 @@ Markmið dagsins:
 
 25/11/2019 14:15 - Bergur - Notendahópagreining
 
-Samantekt á hvað var gert þennan dag:
+**Samantekt á hvað var gert þennan dag:**
 * Klasarit langt komið, teiknað upp struktúr
 * Notendahópagreining langt komin
 * Sett upp A og B kröfur í kröfulista
