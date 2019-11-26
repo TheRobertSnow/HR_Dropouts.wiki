@@ -15,6 +15,7 @@
 _25/11/2019 11:20_ - Daníel, Róbert - Byrja á klasarit  
 _25/11/2019 11:00_ - Alexander - Byrja á að setja upp vinnuskjal og byrja á kröfulista  
 _25/11/2019 14:15_ - Bergur - Notendahópagreining
+_25/11/2019 14:00_ - Arnar - Yfirferð á klasaritun, kröfulista og Notendahópagreiningu
 
 **Samantekt á hvað var gert þennan dag:**
 * Klasarit langt komið, teiknað upp struktúr
@@ -34,3 +35,4 @@ _26/11/2019 9:13_ - Róbert - Klára samantekt á klösum fyrir klasarit.
 _26/11/2019 9:55_ - Alexander - Halda áfram með kröfulista
 _26/11/2019 10:16_ - Róbert - Byrja á wiki fyrir klasarit.
 _26/11/2019 12:40_ - Daníel, Róbert - Endurgera uppsetningu klasarits
+_26/11/2019 12:40_ - Arnar, Bergur - Notendahópagreiningu. frh.
