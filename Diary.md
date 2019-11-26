@@ -23,3 +23,5 @@ Samantekt á hvað var gert þennan dag:
 * Sett upp vinnuskjal
 
 ___
+
+26/11/2019 9:13 - Róbert - Klára samantekt á klösum fyrir klasarit.
