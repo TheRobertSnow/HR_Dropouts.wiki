@@ -12,9 +12,9 @@
 * Byrja á kröfulista til viðmóts, með virknikröfum og nytsemis- og notendaupplifunarkröfum
 * Setja upp vinnuskjal
 
-25/11/2019 11:20 - Daníel, Róbert - Byrja á klasarit  
-25/11/2019 11:00 - Alexander - Byrja á að setja upp vinnuskjal og byrja á kröfulista  
-25/11/2019 14:15 - Bergur - Notendahópagreining
+_25/11/2019 11:20_ - Daníel, Róbert - Byrja á klasarit  
+_25/11/2019 11:00_ - Alexander - Byrja á að setja upp vinnuskjal og byrja á kröfulista  
+_25/11/2019 14:15_ - Bergur - Notendahópagreining
 
 **Samantekt á hvað var gert þennan dag:**
 * Klasarit langt komið, teiknað upp struktúr
@@ -30,6 +30,6 @@
 * Byrja á kröfulista til viðmóts, með virknikröfum og nytsemis- og notendaupplifunarkröfum
 * Setja upp vinnuskjal
 
-26/11/2019 9:13 - Róbert - Klára samantekt á klösum fyrir klasarit.  
-26/11/2019 9:55 - Alexander-  
-26/11/2019 10:16 - Róbert - Byrja á wiki fyrir klasarit.
+_26/11/2019 9:13_ - Róbert - Klára samantekt á klösum fyrir klasarit.  
+_26/11/2019 9:55_ - Alexander-  
+_26/11/2019 10:16_ - Róbert - Byrja á wiki fyrir klasarit.
