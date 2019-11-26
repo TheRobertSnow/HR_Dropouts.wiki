@@ -1,14 +1,15 @@
-Welcome to the HR_Dropouts wiki!
-
-25.nov:
+# Dagbók - Verklegt námskeið 1 - T-113-VLN1
+## Yfirlit
+[25. Nov](#25. nov)
+## 25. Nov
 Markmið dagsins:
-Byrja á klasariti
-Gera notendahópagreiningu
-Byrja á notkunartilvikum
-Byrja á stöðuritum
-Byrja á útlitshönnun á wire-frame með happy path
-Byrja á kröfulista til viðmóts, með virknikröfum og nytsemis- og notendaupplifunarkröfum
-Setja upp vinnuskjal
+* Byrja á klasariti
+* Gera notendahópagreiningu
+* Byrja á notkunartilvikum
+* Byrja á stöðuritum
+* Byrja á útlitshönnun á wire-frame með happy path
+* Byrja á kröfulista til viðmóts, með virknikröfum og nytsemis- og notendaupplifunarkröfum
+* Setja upp vinnuskjal
 
 25/11/2019 11:20 - Daníel, Róbert - Byrja á klasarit
 
@@ -21,7 +22,5 @@ Samantekt á hvað var gert þennan dag:
 * Notendahópagreining langt komin
 * Sett upp A og B kröfur í kröfulista
 * Sett upp vinnuskjal
-
-___
-
+## 26. Nov
 26/11/2019 9:13 - Róbert - Klára samantekt á klösum fyrir klasarit.
