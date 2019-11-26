@@ -31,5 +31,6 @@
 * Byrja á útlitshönnun á wire-frame með happy path
 * Byrja á kröfulista til viðmóts, með virknikröfum og nytsemis- og notendaupplifunarkröfum
 * Setja upp vinnuskjal
-26/11/2019 9:13 - Róbert - Klára samantekt á klösum fyrir klasarit.
-26/11/2019 9:55 - Alexander- 
+26/11/2019 9:13 - Róbert - Klára samantekt á klösum fyrir klasarit.  
+26/11/2019 9:55 - Alexander-  
+26/11/2019 10:16 - Róbert - Byrja á wiki fyrir klasarit.
