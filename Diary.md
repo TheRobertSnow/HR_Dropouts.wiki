@@ -20,5 +20,4 @@ Notendahópagreining langt komin
 Sett upp A og B kröfur í kröfulista
 Sett upp vinnuskjal
 
-
-
+___
