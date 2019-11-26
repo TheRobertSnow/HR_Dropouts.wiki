@@ -1,2 +1,3 @@
-Welcome to the HR_Dropouts wiki!
-This is where the magic happens
+## Yfirlit
+__[Diary](https://github.com/TheRobertSnow/HR_Dropouts/wiki/Diary)__  
+__[Class diagram](https://github.com/TheRobertSnow/HR_Dropouts/wiki/Class-diagram)__
