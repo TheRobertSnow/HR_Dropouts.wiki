@@ -37,4 +37,6 @@ _26/11/2019 10:16_ - Róbert - Byrja á wiki fyrir klasarit.
 _26/11/2019 12:40_ - Daníel, Róbert - Endurgera uppsetningu klasarits.  
 _26/11/2019 12:40_ - Arnar, Bergur - Notendahópagreiningu. frh.  
 _26/11/2019 14:00_ - Arnar, Bergur - Notendahópagreining kláruð, Byrjað að vinna á stöðuriti.  
-_26/11/2019 14:11_ - Daníel, Róbert - Byrja á hönnun á viðmóti.
+_26/11/2019 14:11_ - Daníel, Róbert - Byrja á hönnun á viðmóti.  
+_26/11/2019 15:25_ - Arnar, Bergur - Stöðurit klárað.  
+_26/11/2019 15:30_ - Arnar - skipuleggja og vinna í uppsetningu skýrslu.  
