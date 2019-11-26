@@ -33,3 +33,4 @@ _25/11/2019 14:15_ - Bergur - Notendahópagreining
 _26/11/2019 9:13_ - Róbert - Klára samantekt á klösum fyrir klasarit.  
 _26/11/2019 9:55_ - Alexander-  
 _26/11/2019 10:16_ - Róbert - Byrja á wiki fyrir klasarit.
+_26/11/2019 12:40_ - Daníel, Róbert - Endurgera uppsetningu klasarits
