@@ -70,3 +70,11 @@ _27/11/2019 16:00_ - Arnar - Byrjað á wire-frame wiki
 * Mesta vandamál dagsins var klárlega að þurfa hugsa betur út í klasaritið og hvernig væri best að nýta 3-laga hönnunina og var teiknað allt upp gróflega á töflu með öllum hópnum áður en Daníel og Róbert fóru sjálfir seinna í að útfæra ritið sjálft.*
 * Wire-Frame hönnun gekk vel að skipuleggja og verður vonandi prufuð á blaði á morgun, einnig var skrifuð dagbók um hana*
 *Notkunartilvikin fyrir A og B kröfur voru að mestu kláruð eftir um 6 klukkustunda vinnu og þarf nú einungis að fínpússa þau og svo mögulega bæta við örfáum notkunartilvikum fyrir C kröfur síðar ef við komumst svo langt.*
+
+## 28. Nov
+**Markmið dagsins:**
+* Klára klasarit
+* Klára klasarit wiki
+* Klára notkunartilvik
+* Klára wire-frame með happy path
+* Klára wire-frame wiki
