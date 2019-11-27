@@ -63,3 +63,4 @@ _27/11/2019 09:15_ - Daníel, Róbert - Halda áfram vinnu við klasarit.
 _27/11/2019 10:00_ - Alexander - Búa til noktunartilvik út frá kröfulista  
 _27/11/2019 10:30_ - Allir - Endurskipuleggja klasariti út frá 3 laga hönnun Gylfa  
 _27/11/2019 14:11_ - Arnar, Bergur - Wire-frame(að mestu klárað)  
+_27/11/2019 16:26_ - Daníel, Róbert - Enþá að vinna í klasariti, Gylfi kom og gaf okkur góð tips.
