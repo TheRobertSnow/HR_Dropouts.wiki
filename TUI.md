@@ -17,3 +17,11 @@ Ekki hefur verið ákveðið hvort við ætlum að hafa landing page en ef það
 # Menu -  
 Við teikningu var ákveðið að hanna sub menus út frá 3 aðal aðgerðum, Create (búa til), Update (uppfæra) og View (skoða/prenta). Við teljum það vera skírara og henta líka hugsanlegri lausn okkar á að læsa ákveðni virkni, t.d. ef það væri krafa um að flugmenn eiga að geta skoðað öll flug og þess háttar (View), þá getum við læst hann út úr hinum flokkunum þar sem hann á ekki að geta haft aðgang að þeim.  
 ![main menu, 1st edition](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Main_menu.png?raw=true)
+  
+# View Data Submenu -
+  
+View Data flokkurinn telst undir Read í CRUD virknin í honum væri í raun bara að skrifa upplýsingar út frá hvað notandi slær inn. Þessi undirflokkur er í raun einfaldastur því hann hefur minnsta virkni hjúpað bakvið hann.  
+Fyrri myndin sýnir alla möguleika.  
+Seinni myndin sýnir dæmu um útprentun.  
+![View Data Submenu, 1st edition](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/View%20Data%20Submenu.png?raw=true)
+![output idea, 1st edition](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/View_data_submenu.png?raw=true)
