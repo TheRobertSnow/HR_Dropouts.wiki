@@ -55,4 +55,7 @@ _26/11/2019 16:30_ - Arnar, Bergur - Byrjað í að skipuleggja og hanna wire-fr
 **Markmið dagsins:**
 * Klára klasarit (í forgangi)
 * Setja upp wiki fyrir stöðurit (halda utan um framtíðar breytingar)
-* Halda áfram með notkunartilvik
+* Halda áfram með notkunartilvik (Aukaatriði)
+* Halda áfram með skýrslu (Aukaatriði)
+
+_27/11/2019 7:50_ - Róbert - Set plan fyrir daginn
