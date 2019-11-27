@@ -24,4 +24,11 @@ View Data flokkurinn telst undir Read í CRUD virknin í honum væri í raun bar
 Fyrri myndin sýnir alla möguleika.  
 Seinni myndin sýnir dæmu um útprentun.  
 ![View Data Submenu, 1st edition](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/View%20Data%20Submenu.png?raw=true)
-![output idea, 1st edition](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/View_data_submenu.png?raw=true)
+![output idea, 1st edition](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/View_data_submenu.png?raw=true)  
+  
+# Create Data Submenu - 
+  
+Create Data flokkurinn væri með alla virkni sem tengist því að búa til nýtt tilvik af eitthverju, t.d. að búa til nýann starfsmann eða nýtt flug. Allir möguleikar innan hans eru ólíkir en virknin á þeim öllum er svipuð. Notandi velur eitthvað af möguleikum og þá er alltaf eitthvað ákveðið format sem myndi sjá til þess að allar upplýsingar sem tilvikið þarfnast myndu vera settar með.
+![Create wireframe 1st edition](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Create_data_1.png?raw=true)  
+__ákveðið ferli myndi koma eftir að það væri valið, ekki er búið að ákveða hvort við treystum notenda til að slá rétt inn eða hvort við myndum þurfa checka á öllum inputs áður en tilvikið er búið til...__
+![create data format 1st edition](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Create_data_2.png?raw=true)
