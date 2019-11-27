@@ -1,5 +1,19 @@
 ## Valmyndir
-
+TUI okkar hefur verið hannað í kringum CRUD hönnunar hugmyndinni sem okkur var sýnt á fyrirlestri og skissuðum við upp hvað væri hægt að gera í hverju sub menu.  
 __Hérna er búið að skrifa upp alla valmöguleika fyrir valmyndir__
 
-![pic](https://i.imgur.com/SynjzVp.jpg "Valmyndir og lið")
+![pic](https://i.imgur.com/SynjzVp.jpg "Valmyndir og lið")  
+
+Framework myndirnar eru unnar í net tólinu [Figma](https://www.figma.com/) og hefur hópurinn ákveðið að við myndum vinna með scroll based TUI en ekki fake-window kerfi.  Ástæðan fyrir því að við viljum scroll based er útaf því að við teljum ekki þurfa hafa dálka hægra megin á skjánnum og væri því frekar þægilegara að geta skoðað hvað maður hefur verið að gera með að geta scrollað upp og athugað.
+  
+Grunn teikningar af kerfinu voru hannaðar af Arnari og Berg og sýna Menus, Sub Menus og hvernig aðgerðir myndu prenta út eða biðja um upplýsingar.  
+  
+  
+  
+# Login -
+Ekki hefur verið ákveðið hvort við ætlum að hafa landing page en ef það væri bætt við sem C krafa myndu kostarnir vera að við getum læst ákveðnum virknum í kerfinu út frá hvaða ID er slegið inn.  
+![1st Revision of Login/Landing ](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Log%20in.png?raw=true)
+
+# Menu -  
+Við teikningu var ákveðið að hanna sub menus út frá 3 aðal aðgerðum, Create (búa til), Update (uppfæra) og View (skoða/prenta). Við teljum það vera skírara og henta líka hugsanlegri lausn okkar á að læsa ákveðni virkni, t.d. ef það væri krafa um að flugmenn eiga að geta skoðað öll flug og þess háttar (View), þá getum við læst hann út úr hinum flokkunum þar sem hann á ekki að geta haft aðgang að þeim.  
+![main menu, 1st edition](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Main_menu.png?raw=true)
