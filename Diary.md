@@ -63,4 +63,9 @@ _27/11/2019 09:15_ - Daníel, Róbert - Halda áfram vinnu við klasarit.
 _27/11/2019 10:00_ - Alexander - Búa til noktunartilvik út frá kröfulista  
 _27/11/2019 10:30_ - Allir - Endurskipuleggja klasariti út frá 3 laga hönnun Gylfa  
 _27/11/2019 14:11_ - Arnar, Bergur - Wire-frame(að mestu klárað)  
-_27/11/2019 16:26_ - Daníel, Róbert - Enþá að vinna í klasariti, Gylfi kom og gaf okkur góð tips.
+_27/11/2019 16:26_ - Daníel, Róbert - Enþá að vinna í klasariti, Gylfi kom og gaf okkur góð tips.  
+_27/11/2019 16:00_ - Arnar - Byrjað á wire-frame wiki  
+  
+**Samantekt**  
+* Mesta vandamál dagsins var klárlega að þurfa hugsa betur út í klasaritið og hvernig væri best að nýta 3-laga hönnunina og var teiknað allt upp gróflega á töflu með öllum hópnum áður en Daníel og Róbert fóru sjálfir seinna í að útfæra ritið sjálft.*
+* Wire-Frame hönnun gekk vel að skipuleggja og verður vonandi prufuð á blaði á morgun, einnig var skrifuð dagbók um hana*
