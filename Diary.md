@@ -60,3 +60,4 @@ _26/11/2019 16:30_ - Arnar, Bergur - Byrjað í að skipuleggja og hanna wire-fr
 * Halda áfram með skýrslu (Aukaatriði)
 
 _27/11/2019 09:15_ - Daníel, Róbert - Halda áfram vinnu við klasarit. 
+_27/11/2019 10:00_ - Alexander - Búa til noktunartilvik út frá kröfulista
