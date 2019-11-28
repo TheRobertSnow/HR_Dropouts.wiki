@@ -21,5 +21,5 @@ __Mynd[1.3]__
 Við hönnun klasaritsins notuðum við þriggja laga hönnun þar sem að klasar eru flokkaðir eftir því hvort að þeir sjá um að vinna með gögn, skrifa gögn eða notendaviðmót. Þessi lög eru tengd saman í gegnum API. IO klasar sjá um allt sem tengist gögnum í skjölum. LL klasar eru fyrir “data crunching” og svo UI klasar sem sjá um það sem tengist notendaviðmóti (rauðir klasar).
 
 __Mynd[1.4]__  
-<img src="https://i.imgur.com/BFl1vD6.png"/>
+<img src="https://i.imgur.com/4P0eUeT.png"/>
 
