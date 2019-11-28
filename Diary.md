@@ -89,8 +89,9 @@ _28/11/2019 10:30_ - Daníel, Róbert - Byrjuðu að klára klasarit.
 _28/11/2019 11:30_ - Bergur - gera wire_frame wiki-ið  
 _28/11/2019 12:10_ - Daníel, Róbert - Kláruðum klasarit í bili 👍.   
 _28/11/2019 12:10_ - Arnar, Bergur - áframhald með TUI(wire-frame) wiki.  
-_28/11/2019 12:22_ - Alexander - Byrja að vinna í stöðuriti fyrir stöðu vinnuferðar, áætla 2 klukkutíma í vinnu.  
+_28/11/2019 12:22_ - Alexander, Róbert - Byrja að vinna í stöðuriti fyrir stöðu vinnuferðar, áætla 2 klukkutíma í vinnu.  
 _28/11/2019 12:24_ - Alexander - Notkunartilvik og kröfulisti kláraður.  
 _28/11/2019 12:35_ - Arnar, Daníel - Byrjað að vinna í happy path fyrir 5 algeng/flókin notkunartilvik.    
 _28/11/2019 12:56_ - Bergur - TUI wiki Klárað.  
+_28/11/2019 13:30_ - Alexander, Róbert klára stöðuritið
 _28/11/2019 13:34_ - Arnar - Byrjað að skipuleggja viðtöl fyrir viðmótið.  
