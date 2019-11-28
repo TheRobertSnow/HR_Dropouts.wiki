@@ -79,5 +79,7 @@ _27/11/2019 16:00_ - Arnar - Byrjað á wire-frame wiki
 * Klára notkunartilvik
 * Klára wire-frame með happy path
 * Klára wire-frame wiki
+* Klára kröfulista
+* Vinna í skýrslu 
 
 _28/11/2019 8:00_ - Róbert - Byrja að uppfæra klasa wiki  
