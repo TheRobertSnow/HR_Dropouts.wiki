@@ -99,10 +99,19 @@ _28/11/2019 13:34_ - Arnar - Byrjað að skipuleggja viðtöl fyrir viðmótið.
 _28/11/2019 15:00_ - Arnar, Bergur - Byrjað að taka viðtöl eftir prufuviðtal.  
 _28/11/2019 15:20_ - Daníel - Kláraði Happy path fyrir 5 algeng/flókin notkunartilvik.  
 _28/11/2019 15:30_ - Bergur - Henda inn töflum fyrir notendaprófanir.  
+_28/11/2019 16:30_ - 3 Viðtöl kláruð og gögnum skilað inn í skýrslu.
+
+**Samantekt:**
+* WireFrame klárað.
+* Happy Path klárað fyrir 5 notkunartilvik.
+* Notkunartilvik og kröfulisti klárað.
+* Klasarit tilbúið.
 
 ## 29. Nov
 **Markmið dagsins:**
 * Yfirferð á öllum wiki síðum
 * Yfirferð á skýrslu
+* AMK 2 viðtöl 
+* Byrja að skipuleggja hvaða gögn eiga heima í CSV skrám.
 
 
