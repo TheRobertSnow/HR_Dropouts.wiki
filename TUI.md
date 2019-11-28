@@ -37,4 +37,4 @@ __ákveðið ferli myndi koma eftir að það væri valið, ekki er búið að �
 # Update Data Submenu -
 
 Update Data flokkurinn er með alla þá virkni sem kemur því við að uppfæra gögn sem eru nú þegar til í kerfinu, t.d. er hægt að breyta ákveðnum upplýsingum um starfsmenn, flugvélar og fleira. Í þessum flokk er einnig hægt að breyta upplýsingum um flugferðir, þ.e.a.s. hætta við flugferð eða breyta tímanum á flugferðum. Það er ekki hægt að breyta öllum upplýsingum t.d. er ekki hægt að breyta kennitölu starfsmanns. Þegar yfirmaður vill breyta upplýsingum að þá kemur formatið sem er í create flokknum en það koma ekki upplýsingar upp sem er ekki hægt að breyta.
-(https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Update_data_sumbenu_1.png?raw=true)
+![]((https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Update_data_sumbenu_1.png?raw=true))
