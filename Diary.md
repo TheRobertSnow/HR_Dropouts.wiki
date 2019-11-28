@@ -98,3 +98,9 @@ _28/11/2019 13:34_ - Arnar - Byrjað að skipuleggja viðtöl fyrir viðmótið.
 _28/11/2019 15:00_ - Arnar, Bergur - Byrjað að taka viðtöl eftir prufuviðtal.  
 _28/11/2019 15:20_ - Daníel - Kláraði Happy path fyrir 5 algeng/flókin notkunartilvik.  
 _28/11/2019 15:30_ - Bergur - Henda inn töflum fyrir notendaprófanir.  
+
+## 29. Nov
+**Markmið dagsins:**
+* Setja betri útskýringar undir klasaritið
+* Klára skýrsluna
+
