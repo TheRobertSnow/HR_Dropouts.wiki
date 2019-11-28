@@ -14,10 +14,10 @@
 * Byrja á kröfulista til viðmóts, með virknikröfum og nytsemis- og notendaupplifunarkröfum
 * Setja upp vinnuskjal
 
-_25/11/2019 11:20_ - Daníel, Róbert - Byrja á klasarit  
-_25/11/2019 11:00_ - Alexander - Byrja á að setja upp vinnuskjal og byrja á kröfulista  
-_25/11/2019 14:00_ - Arnar - Yfirferð á klasaritun, kröfulista og Notendahópagreiningu  
-_25/11/2019 14:15_ - Bergur - Notendahópagreining
+_25/11/2019 11:20_ - Daníel, Róbert - Byrja á klasarit.  
+_25/11/2019 11:00_ - Alexander - Byrja á að setja upp vinnuskjal og byrja á kröfulista.  
+_25/11/2019 14:00_ - Arnar - Yfirferð á klasaritun, kröfulista og Notendahópagreiningu.  
+_25/11/2019 14:15_ - Bergur - Notendahópagreining.  
 
 **Samantekt á hvað var gert þennan dag:**
 * Klasarit langt komið, teiknað upp struktúr
@@ -61,11 +61,11 @@ _26/11/2019 16:30_ - Arnar, Bergur - Byrjað í að skipuleggja og hanna wire-fr
 * Halda áfram með skýrslu (Aukaatriði)
 
 _27/11/2019 09:15_ - Daníel, Róbert - Halda áfram vinnu við klasarit.     
-_27/11/2019 10:00_ - Alexander - Búa til noktunartilvik út frá kröfulista  
-_27/11/2019 10:30_ - Allir - Endurskipuleggja klasariti út frá 3 laga hönnun Gylfa  
-_27/11/2019 14:11_ - Arnar, Bergur - Wire-frame(að mestu klárað)  
+_27/11/2019 10:00_ - Alexander - Búa til noktunartilvik út frá kröfulista.  
+_27/11/2019 10:30_ - Allir - Endurskipuleggja klasariti út frá 3 laga hönnun Gylfa.  
+_27/11/2019 14:11_ - Arnar, Bergur - Wire-frame(að mestu klárað).  
 _27/11/2019 16:26_ - Daníel, Róbert - Enþá að vinna í klasariti, Gylfi kom og gaf okkur góð tips.  
-_27/11/2019 16:00_ - Arnar - Byrjað á wire-frame wiki  
+_27/11/2019 16:00_ - Arnar - Byrjað á wire-frame wiki.  
 _27/11/2019 18:00_ - Alexander - Klára notkunartilvik.
   
 **Samantekt**  
@@ -86,14 +86,14 @@ _27/11/2019 18:00_ - Alexander - Klára notkunartilvik.
 _28/11/2019 8:00_ - Róbert - Byrja að uppfæra klasa wiki.  
 _28/11/2019 10:10_ - Alexander - Vinna í notkunartilvikunum, áætla 2 klukkutíma í vinnu.    
 _28/11/2019 10:30_ - Daníel, Róbert - Byrjuðu að klára klasarit.   
-_28/11/2019 11:30_ - Bergur - gera wire_frame wiki-ið  
+_28/11/2019 11:30_ - Bergur - gera wire_frame wiki-ið.  
 _28/11/2019 12:10_ - Daníel, Róbert - Kláruðum klasarit í bili 👍.   
 _28/11/2019 12:10_ - Arnar, Bergur - áframhald með TUI(wire-frame) wiki.  
 _28/11/2019 12:22_ - Alexander, Róbert - Byrja að vinna í stöðuriti fyrir stöðu vinnuferðar, áætla 2 klukkutíma í vinnu.  
 _28/11/2019 12:24_ - Alexander - Notkunartilvik og kröfulisti kláraður.  
 _28/11/2019 12:35_ - Arnar, Daníel - Byrjað að vinna í happy path fyrir 5 algeng/flókin notkunartilvik.    
 _28/11/2019 12:56_ - Bergur - TUI wiki Klárað.  
-_28/11/2019 13:30_ - Alexander, Róbert klára stöðuritið
+_28/11/2019 13:30_ - Alexander, Róbert klára stöðuritið.  
 _28/11/2019 13:34_ - Arnar - Byrjað að skipuleggja viðtöl fyrir viðmótið.  
 _28/11/2019 15:00_ - Arnar, Bergur - Byrjað að taka viðtöl eftir prufuviðtal.  
 _28/11/2019 15:20_ - Daníel - Kláraði Happy path fyrir 5 algeng/flókin notkunartilvik.  
