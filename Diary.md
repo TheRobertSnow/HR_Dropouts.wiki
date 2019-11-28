@@ -87,4 +87,4 @@ _28/11/2019 8:00_ - Róbert - Byrja að uppfæra klasa wiki.
 _28/11/2019 10:10_ - Alexander - Vinna í notkunartilvikunum, áætla 2 klukkutíma í vinnu.  
 _28/11/2019 10:30_ - Daníel, Róbert - Byrjuðu að klára klasarit.  
 _28/11/2019 12:10_ - Daníel, Róbert - Kláruðum klasarit í bili 👍.  
-_
+_28/11/2019 12:10_ - Arnar - áframhald með TUI(wire-frame) wiki
