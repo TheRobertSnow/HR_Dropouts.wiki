@@ -4,6 +4,7 @@
 [26. Nov](#26-nov)  
 [27. Nov](#27-nov)  
 [28. Nov](#28-nov)
+[29. Nov](#29-nov)
 ## 25. Nov
 **Markmið dagsins:**
 * Byrja á klasariti
@@ -101,6 +102,7 @@ _28/11/2019 15:30_ - Bergur - Henda inn töflum fyrir notendaprófanir.
 
 ## 29. Nov
 **Markmið dagsins:**
-* Setja betri útskýringar undir klasaritið
-* Klára skýrsluna
+* Yfirferð á öllum wiki síðum
+* Yfirferð á skýrslu
+
 
