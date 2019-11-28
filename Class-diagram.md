@@ -14,4 +14,9 @@ __Mynd[1.2]__
 ## Teiknað upp tengingar í klasarit
 
 __Mynd[1.3]__  
-<img src="https://i.imgur.com/Jly70Ru.jpg"/> 
+<img src="https://i.imgur.com/Jly70Ru.jpg"/>
+
+## Endurbætt klasarit
+
+__Mynd[1.4]__  
+<img src="https://i.imgur.com/KyPk4hu.png"/>
