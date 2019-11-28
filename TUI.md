@@ -9,7 +9,6 @@ Framework myndirnar eru unnar í net tólinu [Figma](https://www.figma.com/) og 
 Grunn teikningar af kerfinu voru hannaðar af Arnari og Berg og sýna Menus, Sub Menus og hvernig aðgerðir myndu prenta út eða biðja um upplýsingar.  
   
   
-  
 # Login -
 Ekki hefur verið ákveðið hvort við ætlum að hafa landing page en ef það væri bætt við sem C krafa myndu kostarnir vera að við getum læst ákveðnum virknum í kerfinu út frá hvaða ID er slegið inn.  
 ![1st Revision of Login/Landing ](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Log%20in.png?raw=true)
@@ -37,4 +36,4 @@ __ákveðið ferli myndi koma eftir að það væri valið, ekki er búið að �
 # Update Data Submenu -
 
 Update Data flokkurinn er með alla þá virkni sem kemur því við að uppfæra gögn sem eru nú þegar til í kerfinu, t.d. er hægt að breyta ákveðnum upplýsingum um starfsmenn, flugvélar og fleira. Í þessum flokk er einnig hægt að breyta upplýsingum um flugferðir, þ.e.a.s. hætta við flugferð eða breyta tímanum á flugferðum. Það er ekki hægt að breyta öllum upplýsingum t.d. er ekki hægt að breyta kennitölu starfsmanns. Þegar yfirmaður vill breyta upplýsingum að þá kemur formatið sem er í create flokknum en það koma ekki upplýsingar upp sem er ekki hægt að breyta.
-![update](https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Update_data_sumbenu_1.png?raw=true)
+![yes](  https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Update_data_submenu_1.png)
