@@ -2,7 +2,8 @@
 ## Yfirlit
 [25. Nov](#25-nov)  
 [26. Nov](#26-nov)  
-[27. Nov](#27-nov)
+[27. Nov](#27-nov)  
+[28. Nov](#28-nov)
 ## 25. Nov
 **Markmið dagsins:**
 * Byrja á klasariti
@@ -79,4 +80,4 @@ _27/11/2019 16:00_ - Arnar - Byrjað á wire-frame wiki
 * Klára wire-frame með happy path
 * Klára wire-frame wiki
 
-_28/11/2019 8:00 - Róbert - Byrja að uppfæra klasa wiki_  
+_28/11/2019 8:00_ - Róbert - Byrja að uppfæra klasa wiki  
