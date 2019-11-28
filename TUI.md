@@ -45,3 +45,7 @@ Update Data flokkurinn er með alla þá virkni sem kemur því við að uppfær
 Að því loknu er hægt að sjá optionin sem sá notandi má breyta
 
 ![kukur](  https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Update_data_submenu_3.png)
+
+Gömlu upplýsingarnar sem notandi vill breyta og nýju upplýsingarnar sem hann vill setja inn kemur að neðan eins og sést á mynd hér að neðan
+
+![kukur](  https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Update_data_submenu_4.png)
