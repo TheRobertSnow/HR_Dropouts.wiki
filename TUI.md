@@ -39,4 +39,4 @@ Update Data flokkurinn er með alla þá virkni sem kemur því við að uppfær
 ![yes](  https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Update_data_submenu_1.png)
 
 Þegar yfirmaður reynir að breyta upplýsingum þarf hann að passa einhverskonar check sem checkar hvort notandi megi breyta upplýsingum.
-![fd](Update_data_submenu_3.png)
+![kukur](  https://github.com/TheRobertSnow/HR_Dropouts/blob/master/diaryPictures/WireFrame/Update_data_submenu_2.png)
