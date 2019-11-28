@@ -18,7 +18,8 @@ __Mynd[1.3]__
 
 ## Endurbætt klasarit
 Á mynd 1.4 er loka klasarit fyrstu uppfærslu (útgáfa 1.0).  
-Við hönnun klasaritsins notuðum við þriggja laga hönnun þar sem að klasar eru flokkaðir eftir því hvort að þeir sjá um að vinna með gögn, skrifa gögn eða notendaviðmót. Þessi lög eru tengd saman í gegnum API. IO klasar sjá um allt sem tengist gögnum í skjölum. LL klasar eru fyrir “data crunching” og svo UI klasar sem sjá um það sem tengist notendaviðmóti (rauðir klasar).
+Við hönnun klasaritsins notuðum við þriggja laga hönnun þar sem að klasar eru flokkaðir eftir því hvort að þeir sjá um að vinna með gögn, skrifa gögn eða notendaviðmót. Þessi lög eru tengd saman í gegnum API. IO klasar sjá um allt sem tengist gögnum í skjölum. LL klasar eru fyrir “data crunching” og svo UI klasar sem sjá um það sem tengist notendaviðmóti (rauðir klasar).  
+Það tók okkur u.þ.b. þrjá daga að hanna klasaritið. Fyrsta daginn komum við upp með hönnun sem að var skotin niður af Gylfa. En eftir að fá ráðleggingar frá Gylfa enduðum við með beturumbætt klasarit. Mestu vandræðin sem við lenntum í var tengingin milli klasanna. Tók okkur líka góðan tíma í að ákveða hvernig væri hægt að beturumbæta eiginleika klasanna og hvernig tengingin milli klasanna ætti að vera.
 
 __Mynd[1.4]__  
 <img src="https://i.imgur.com/4P0eUeT.png"/>
