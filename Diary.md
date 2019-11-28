@@ -3,7 +3,7 @@
 [25. Nov](#25-nov)  
 [26. Nov](#26-nov)  
 [27. Nov](#27-nov)  
-[28. Nov](#28-nov)
+[28. Nov](#28-nov)  
 [29. Nov](#29-nov)
 ## 25. Nov
 **Markmið dagsins:**
