@@ -83,3 +83,4 @@ _27/11/2019 16:00_ - Arnar - Byrjað á wire-frame wiki
 * Vinna í skýrslu 
 
 _28/11/2019 8:00_ - Róbert - Byrja að uppfæra klasa wiki  
+_28/11/2019 10:10_ - Alexander - Vinna í notkunartilvikunum, áætla 2 klukkutíma í vinnu
