@@ -69,9 +69,9 @@ _27/11/2019 16:00_ - Arnar - Byrjað á wire-frame wiki
 _27/11/2019 18:00_ - Alexander - Klára notkunartilvik.
   
 **Samantekt**  
-* Mesta vandamál dagsins var klárlega að þurfa hugsa betur út í klasaritið og hvernig væri best að nýta 3-laga hönnunina og var teiknað allt upp gróflega á töflu með öllum hópnum áður en Daníel og Róbert fóru sjálfir seinna í að útfæra ritið sjálft.*
-* Wire-Frame hönnun gekk vel að skipuleggja og verður vonandi prufuð á blaði á morgun, einnig var skrifuð dagbók um hana*
-*Notkunartilvikin fyrir A og B kröfur voru að mestu kláruð eftir um 6 klukkustunda vinnu og þarf nú einungis að fínpússa þau og svo mögulega bæta við örfáum notkunartilvikum fyrir C kröfur síðar ef við komumst svo langt.*
+* Mesta vandamál dagsins var klárlega að þurfa hugsa betur út í klasaritið og hvernig væri best að nýta 3-laga hönnunina og var teiknað allt upp gróflega á töflu með öllum hópnum áður en Daníel og Róbert fóru sjálfir seinna í að útfæra ritið sjálft.
+* Wire-Frame hönnun gekk vel að skipuleggja og verður vonandi prufuð á blaði á morgun, einnig var skrifuð dagbók um hana
+* Notkunartilvikin fyrir A og B kröfur voru að mestu kláruð eftir um 6 klukkustunda vinnu og þarf nú einungis að fínpússa þau og svo mögulega bæta við örfáum notkunartilvikum fyrir C kröfur síðar ef við komumst svo langt.
 
 ## 28. Nov
 **Markmið dagsins:**
@@ -95,3 +95,4 @@ _28/11/2019 12:35_ - Arnar, Daníel - Byrjað að vinna í happy path fyrir 5 al
 _28/11/2019 12:56_ - Bergur - TUI wiki Klárað.  
 _28/11/2019 13:30_ - Alexander, Róbert klára stöðuritið
 _28/11/2019 13:34_ - Arnar - Byrjað að skipuleggja viðtöl fyrir viðmótið.  
+_28/11/2019 15:00_ - Arnar, Bergur - Byrjað að taka viðtöl eftir prufuviðtal.  
