@@ -96,5 +96,5 @@ _28/11/2019 12:56_ - Bergur - TUI wiki Klárað.
 _28/11/2019 13:30_ - Alexander, Róbert klára stöðuritið
 _28/11/2019 13:34_ - Arnar - Byrjað að skipuleggja viðtöl fyrir viðmótið.  
 _28/11/2019 15:00_ - Arnar, Bergur - Byrjað að taka viðtöl eftir prufuviðtal.  
-_28/11/2019 15:20_ - Daníel - Kláraði Happy path fyrir 5 algeng/flókin notkunartilvik. 
+_28/11/2019 15:20_ - Daníel - Kláraði Happy path fyrir 5 algeng/flókin notkunartilvik.  
 _28/11/2019 15:30_ - Bergur - Henda inn töflum fyrir notendaprófanir.  
