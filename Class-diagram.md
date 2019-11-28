@@ -17,6 +17,8 @@ __Mynd[1.3]__
 <img src="https://i.imgur.com/Jly70Ru.jpg"/>
 
 ## Endurbætt klasarit
+Á mynd 1.4 er loka klasarit fyrstu uppfærslu (útgáfa 1.0). 
 
 __Mynd[1.4]__  
-<img src="https://i.imgur.com/KyPk4hu.png"/>
+<img src="https://i.imgur.com/BFl1vD6.png"/>
+
