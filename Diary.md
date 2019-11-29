@@ -123,5 +123,7 @@ _29/11/2019 11:28_ - Daníel, Róbert - Klára frágang klasarits, í skýrslu o
 _29/11/2019 11:24_ - INFO - Hópurinn ákvað að sleppa notendaviðtölum þar sem að ekki var búið að negla niður 
  útfærslu á viðmóti forrits.  
 _29/11/2019 11:55_ - Arnar - Endurgera wireframe með fleiri sub-menus til að koma fyrir fleiri möguleikum.  
+_29/11/2019 14:00_ - Allir, endurhanna einföld wireframes
+_29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 
 
