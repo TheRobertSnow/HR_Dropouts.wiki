@@ -126,4 +126,9 @@ _29/11/2019 11:55_ - Arnar - Endurgera wireframe með fleiri sub-menus til að k
 _29/11/2019 14:00_ - Allir, endurhanna einföld wireframes
 _29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 
+**Samantekt:**
+* Fyrsta uppkast af skýrslunni klárað
+* Bætt við upplýsingum um klasaritið
+* Hönnuð einföld wireframes
+* Gerðar notendaprófanir á þessum wireframes
 
