@@ -42,7 +42,7 @@ Input "b" to go back or "m" to go to main menu
 input: 
  
 if input == 1:
-————————————————
+————————————————   
 View worker 
 
 
@@ -57,7 +57,7 @@ input:
 
 
 if input for example 1:
-———————————————
+———————————————   
  View Pilot
 
 please input Pilot´s name or SSN
@@ -68,7 +68,7 @@ Input "b" to go back or "m" to go to main menu
 
 input: 
 
-——————————————
+——————————————   
 Pilot information:
 Name: jón jónsson
 Number: 83838327
