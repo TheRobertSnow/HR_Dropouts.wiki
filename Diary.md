@@ -113,10 +113,12 @@ _28/11/2019 16:30_ - 3 Viðtöl kláruð og gögnum skilað inn í skýrslu.
 * Yfirferð á skýrslu
 * Fínpússa skýrslu
 * AMK 2 viðtöl 
-* Byrja að skipuleggja hvaða gögn eiga heima í CSV skrám.
+* Byrja að skipuleggja hvaða gögn eiga heima í CSV skrám.  
+
 
 _29/11/2019 10:14_ - Alexander fínpússa  skýrslu, áætla 4 klukkustundir  
 _29/11/2019 10:19_ - Daníel, Róbert - Klára að ganga frá klasariti í skýrslu og á wiki. Áætla 2 klst
+_29/11/2019 10:19_ - Bergur - Pússa viðtals töflurnar  
 
 
 
