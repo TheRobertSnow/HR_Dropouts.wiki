@@ -121,6 +121,7 @@ _29/11/2019 10:19_ - Daníel, Róbert - Klára að ganga frá klasariti í skýr
 _29/11/2019 10:19_ - Bergur - Pússa viðtals töflurnar  
 _29/11/2019 10:19_ - Róbert - Uppfæri wiki fyrir stöðurit.  
 _29/11/2019 11:28_ - Daníel, Róbert - Klára frágang klasarits, í skýrslu og á wiki.  
-_29/11/2019 11:24_ - INFO - Hópurinn ákvað að sleppa notendaviðtölum þar sem að ekki var búið að negla niður útfærslu á viðmóti forrits.
+_29/11/2019 11:24_ - INFO - Hópurinn ákvað að sleppa notendaviðtölum þar sem að ekki var búið að negla niður 
+ útfærslu á viðmóti forrits.
 
 
