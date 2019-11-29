@@ -41,7 +41,7 @@ Input "b" to go back or "m" to go to main menu
 
 input: 
  
-if input == 1:
+if input == 1:  
 ————————————————   
 View worker 
 
@@ -53,10 +53,10 @@ Input number to access sublist
 Fx input "1" to access ”View pilot” sublist
 Input "b" to go back or "m" to go to main menu
 
-input: 
+input:   
 
 
-if input for example 1:
+if input for example 1:  
 ———————————————   
  View Pilot
 
@@ -66,7 +66,7 @@ for example 050400-2250
 
 Input "b" to go back or "m" to go to main menu
 
-input: 
+input:   
 
 ——————————————   
 Pilot information:
