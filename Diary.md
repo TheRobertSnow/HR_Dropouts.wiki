@@ -120,6 +120,6 @@ _29/11/2019 10:14_ - Alexander fínpússa  skýrslu, áætla 4 klukkustundir
 _29/11/2019 10:19_ - Daníel, Róbert - Klára að ganga frá klasariti í skýrslu og á wiki. Áætla 2 klst
 _29/11/2019 10:19_ - Bergur - Pússa viðtals töflurnar  
 _29/11/2019 10:19_ - Róbert - Uppfæri wiki fyrir stöðurit.
-
+_29/11/2019 11:24_ - INFO - Hópurinn ákvað að sleppa notendaviðtölum þar sem að ekki var búið að negla niður útfærslu á viðmóti forrits.
 
 
