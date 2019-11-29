@@ -23,7 +23,7 @@ Input:
 
 Input: 
 ```
-
+```
 ------------------------------
         View Data
 ------------------------------
@@ -76,8 +76,8 @@ gmail: jon@nan.is
 licence type: 1
 available: False
 eh meira info sem er úr pilot clasanum
-
-##Bæta starfsmanni við vinnuferð
+```
+## Bæta starfsmanni við vinnuferð
 
 ```
 Update data
@@ -238,8 +238,9 @@ Social security number: 1234561269
 
 Old value: Penny Lane 43
 
-Input new Value: ```
-
+Input new Value: 
+```
+## Create Data
 ```
 Create Data
 --------------------------------------------
