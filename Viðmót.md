@@ -240,4 +240,132 @@ Old value: Penny Lane 43
 
 Input new Value: ```
 
+```
+Create Data
+--------------------------------------------
+  1. Create Worker
+  2. Create Airplane
+  3. Create Flight Route
+  4. Create Voyage
+  5. Create Flight
+--------------------------------------------
+Input choice:(b for Back, m for Main Menu)
+```
+```
+1. Create Worker
+--------------------------------------------
+Please input the following information:
+- Social Security Number:
+- Name:
+- Position:
+- Address:
+- Phone:
+- Cellphone:
+- Email:
+- PlaneLicence:
+
+Worker successfully created!
+
+Prints out info on the created worker
+--------------------------------------------
+```
+```
+2. Create Airplane
+--------------------------------------------
+- PlaneReg:
+- Manufacturer:
+- Model:
+- NumberOfSeats:
+- Odometer:
+
+Airplane successfully created!
+
+Prints info on the created airplane
+--------------------------------------------
+```
+```
+3. Create Flight Route
+--------------------------------------------
+- Country:
+- Airport:
+- FlightDistance:
+- TravelTime:
+- EmergencyContact:
+- EmergencyNumber:
+
+Flight Route successfully created!
+
+Prints the created flight route
+--------------------------------------------
+```
+```
+4. Create Voyage
+--------------------------------------------
+1. Create Voyage using existing flights
+2. Create Voyage by creating 2 flights
+Input choice:(b for Back, m for Main Menu)
+--------------------------------------------
+
+
+4.1. Create Voyage using existing flights
+--------------------------------------------
+- FlightOutID: int
+- FlightBackID: int
+
+Add Crew
+- Main Pilot:
+- Extra Pilot:
+- Main Flight attendant:
+Enter name to add another flight attendant(q to stop adding attendants):
+
+Crew successfully Added!
+Voyage successfully created!
+
+Prints out Voyage info
+--------------------------------------------
+
+
+4.2. Create Voyage by creating 2 flights
+--------------------------------------------
+Flight 1
+- Airplane:
+- Origin:
+- Destination:
+- DepartureTime:
+
+Flight 1 successfully created!
+
+Flight 2
+- DepartureTime:
+
+Flight 2 successfully created!
+
+Add Crew
+- Main Pilot:
+- Extra Pilot:
+- Main Flight attendant:
+Enter name to add another flight attendant(q to stop adding attendants):
+
+Crew successfully Added!
+Voyage successfully created!
+
+Prints out Voyage Info
+--------------------------------------------
+```
+```
+5. Create Flight
+--------------------------------------------
+- Airplane:
+- Origin:
+- Destination:
+- DepartureTime:
+
+Flight successfully created!
+
+Prints out the flight Info
+--------------------------------------------
+```
+
+
+
 
