@@ -111,7 +111,11 @@ _28/11/2019 16:30_ - 3 Viðtöl kláruð og gögnum skilað inn í skýrslu.
 **Markmið dagsins:**
 * Yfirferð á öllum wiki síðum
 * Yfirferð á skýrslu
+* Fínpússa skýrslu
 * AMK 2 viðtöl 
 * Byrja að skipuleggja hvaða gögn eiga heima í CSV skrám.
+
+_28/11/2019 13:30_ - Alexander fínpússa  skýrslu, áætla 4 klukkustundir
+
 
 
