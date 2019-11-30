@@ -22,5 +22,5 @@ Við hönnun klasaritsins notuðum við þriggja laga hönnun þar sem að klasa
 Það tók okkur u.þ.b. þrjá daga að hanna klasaritið. Fyrsta daginn komum við með hönnun sem kom fljótt í ljós að myndi ekki ganga upp samkvæmt upplýsingum frá Gylfa. En eftir að fá ágætar ráðleggingar frá Gylfa enduðum við með skárra klasarit. Mestu vandræðin sem við lentum í var tengingin milli klasana og hvaða functions ættu heima í hverjum klasa fyrir sig.  
 
 __Mynd[1.4]__  
-<img src="https://i.imgur.com/4P0eUeT.png"/>
+<img src="https://raw.githubusercontent.com/TheRobertSnow/HR_Dropouts/master/diaryPictures/Untitled%20Diagram%20(3).png"/>
 
