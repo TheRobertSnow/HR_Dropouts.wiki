@@ -135,5 +135,6 @@ _29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 ## 30. Nov
 **Markmið dagsins:**
 * Ræða aðeins um metnaðinn hjá okkur  
-* Markmid
+* Ákveða uppbyggingu á möpputré
+
 
