@@ -147,5 +147,5 @@ _29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 * Skammta verkefni á milli hópmeðlima
 * Æfing í vinnslu með git
 
-_2/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum
-_2/12/2019 12:00 - Bergur - View Data UI
+_2/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum . 
+_2/12/2019 12:00 - Bergur - View Data UI . 
