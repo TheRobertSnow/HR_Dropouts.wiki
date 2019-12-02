@@ -137,4 +137,7 @@ _29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 * Ræða aðeins um metnaðinn hjá okkur  
 * Ákveða uppbyggingu á möpputré
 
+**Samantekt:**
+* Spjölluðum í góðan tíma við Gylfa
+* Settum upp csv skrár
 
