@@ -141,3 +141,10 @@ _29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 * Spjölluðum í góðan tíma við Gylfa
 * Settum upp csv skrár
 
+## 2. Des
+**Markmi dagsins:**
+* Byrja á að útfæra forritið
+* Skammta verkefni á milli hópmeðlima
+* Æfing í vinnslu með git
+
+_2/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum
