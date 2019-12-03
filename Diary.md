@@ -4,7 +4,10 @@
 [26. Nov](#26-nov)  
 [27. Nov](#27-nov)  
 [28. Nov](#28-nov)  
-[29. Nov](#29-nov)
+[29. Nov](#29-nov)  
+[30. Nov](#30-nov)    
+[2. Des](#2-des)  
+[3. Des](#3-des)  
 ## 25. Nov
 **Markmið dagsins:**
 * Byrja á klasariti
@@ -147,7 +150,16 @@ _29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 * Skammta verkefni á milli hópmeðlima
 * Æfing í vinnslu með git
 
-_2/12/2019 9:40 - Alexander- Byrja að vinna í update data UI . 
-_2/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum . 
+_2/12/2019 9:40 - Alexander- Byrja að vinna í update data UI .  
+_2/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum .  
 _2/12/2019 10:30_ - Arnar, Róbert - Byrjuðu að vinna í IO klösum.  
 _2/12/2019 12:00 - Bergur - View Data UI . 
+
+**Samantekt:**
+* Byrjuðum að vinna í forritinu sjá*lfu, engin sérstök markmið sett fyrir.
+
+## 3. Des
+**Markmið dagsins:**
+* Eitthvað sniðugt
+
+_3/12/2019 8:04_ - INFO - Annar dagurinn í viku tvö. Engin kaffivél komin í vinnuherbergið. Engin fyrirsjáanleg framtíð með þessum hóp. 😭
