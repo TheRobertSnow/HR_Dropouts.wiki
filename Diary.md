@@ -161,7 +161,8 @@ _2/12/2019 12:00 - Bergur - View Data UI .
 
 ## 3. Des
 **Markmið dagsins:**
-* Eitthvað sniðugt
+* Koma virkni frá IO klösum yfir til UI klasa
 
 _3/12/2019 8:04_ - INFO - Annar dagurinn í viku tvö. Engin kaffivél komin í vinnuherbergið. Engin fyrirsjáanleg framtíð með þessum hóp. 😭  
+_3/12/2019 8:14_ - Róbert - Vinn áfram með IO klasa  
 _3/12/2019 9:25_ - Arnar - áframhald með að vinna með IO klasa  
