@@ -174,4 +174,10 @@ _03/12/2019 11:00_ - Daníel - Leggja lokahendur á aðalvalmynd, login of creat
 _03/12/2019 13:15_ - Daníel - Kláraði Aðalvalmynd, login og create valmynd í bili.  
 _03/12/2019 13:20_ - Daníel - Byrja á vinnsluklasa fyrir Flights.  
 _03/12/2019 13:30_ - Arnar - klárað helstu virkni á planesIO og tengingar á API, byrjað að vinna í að tengja LL klasana  
-_03/12/2019 15:00_ - Alexander- Kláraði beinagrindina fyrir update menu og submenu    
+_03/12/2019 15:00_ - Alexander- Kláraði beinagrindina fyrir update menu og submenu  
+
+**Samantekt:**
+* Meirihlutinn af UI hlutanum tilbúinn til prófanna.
+* IO klasar í vinnslu.
+* API tenging milli LL og IO skoðuð og gert nokkrar tilraunir.
+* Byrjað að vinna í LL klösum.
