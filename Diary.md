@@ -150,10 +150,11 @@ _29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 * Skammta verkefni á milli hópmeðlima
 * Æfing í vinnslu með git
 
-_2/12/2019 9:40 - Alexander- Byrja að vinna í update data UI .  
-_2/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum .  
-_2/12/2019 10:30_ - Arnar, Róbert - Byrjuðu að vinna í IO klösum.  
-_2/12/2019 12:00 - Bergur - View Data UI . 
+_02/12/2019 9:20 - Daníel - Byrja að vinna í aðalvalmynd, login og create valmynd
+_02/12/2019 9:40 - Alexander- Byrja að vinna í update data UI .  
+_02/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum .  
+_02/12/2019 10:30_ - Arnar, Róbert - Byrjuðu að vinna í IO klösum.  
+_02/12/2019 12:00 - Bergur - View Data UI . 
 
 **Samantekt:**
 * Byrjuðum að vinna í forritinu sjá*lfu, engin sérstök markmið sett fyrir.  
@@ -164,8 +165,11 @@ _2/12/2019 12:00 - Bergur - View Data UI .
 * Koma virkni frá IO klösum yfir til UI klasa
 * Komast langt með að hanna beinagrind UI klasa
 
-_3/12/2019 8:04_ - INFO - Annar dagurinn í viku tvö. Engin kaffivél komin í vinnuherbergið. Engin fyrirsjáanleg framtíð með þessum hóp. 😭  
-_3/12/2019 8:14_ - Róbert - Vinn áfram með IO klasa  
-_3/12/2019 9:25_ - Arnar - áframhald með að vinna með IO klasa  
-_3/12/2019 10:00_ - Alexander- áframhaldi með update klasann fyrir UI  
-_3\12\2019 10:30_ - Bergur - Halda áfram með View kasann fyrir UI   
+_03/12/2019 8:04_ - INFO - Annar dagurinn í viku tvö. Engin kaffivél komin í vinnuherbergið. Engin fyrirsjáanleg framtíð með þessum hóp. 😭  
+_03/12/2019 8:14_ - Róbert - Vinn áfram með IO klasa  
+_03/12/2019 9:25_ - Arnar - áframhald með að vinna með IO klasa  
+_03/12/2019 10:00_ - Alexander- áframhaldi með update klasann fyrir UI  
+_03/12/2019 10:30_ - Bergur - Halda áfram með View kasann fyrir UI   
+_03/12/2019 11:00_ - Daníel - Leggja lokahendur á aðalvalmynd, login of create valmynd
+_03/12/2019 13:15_ - Daníel - Kláraði Aðalvalmynd, login og create valmynd í bili
+_03/12/2019 13:20_ - Daníel - Byrja á vinnsluklasa fyrir Flights
