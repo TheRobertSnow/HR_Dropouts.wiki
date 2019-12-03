@@ -156,10 +156,12 @@ _2/12/2019 10:30_ - Arnar, Róbert - Byrjuðu að vinna í IO klösum.
 _2/12/2019 12:00 - Bergur - View Data UI . 
 
 **Samantekt:**
-* Byrjuðum að vinna í forritinu sjá*lfu, engin sérstök markmið sett fyrir.
+* Byrjuðum að vinna í forritinu sjá*lfu, engin sérstök markmið sett fyrir.  
+* Mesta vesen með IO klasana var útfærslan á hvernig við ætlum að halda utan um gögn og að skrifa ný gögn inn í skrá.  
 
 ## 3. Des
 **Markmið dagsins:**
 * Eitthvað sniðugt
 
-_3/12/2019 8:04_ - INFO - Annar dagurinn í viku tvö. Engin kaffivél komin í vinnuherbergið. Engin fyrirsjáanleg framtíð með þessum hóp. 😭
+_3/12/2019 8:04_ - INFO - Annar dagurinn í viku tvö. Engin kaffivél komin í vinnuherbergið. Engin fyrirsjáanleg framtíð með þessum hóp. 😭  
+_3/12/2019 9:25_ - Arnar - áframhald með að vinna með IO klasa  
