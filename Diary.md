@@ -168,3 +168,4 @@ _3/12/2019 8:04_ - INFO - Annar dagurinn í viku tvö. Engin kaffivél komin í 
 _3/12/2019 8:14_ - Róbert - Vinn áfram með IO klasa  
 _3/12/2019 9:25_ - Arnar - áframhald með að vinna með IO klasa  
 _3/12/2019 10:00_ - Alexander- áframhaldi með update klasann fyrir UI  
+_3\12\2019 10:30_ - Bergur - Halda áfram með View kasann fyrir UI   
