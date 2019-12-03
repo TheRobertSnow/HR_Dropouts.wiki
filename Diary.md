@@ -118,16 +118,16 @@ _28/11/2019 15:30_ - Bergur, Alexander - Henda inn töflum fyrir notendaprófani
 * Byrja að skipuleggja hvaða gögn eiga heima í CSV skrám.  
 
 
-_29/11/2019 10:14_ - Alexander fínpússa  skýrslu, áætla 4 klukkustundir  
-_29/11/2019 10:19_ - Daníel, Róbert - Klára að ganga frá klasariti í skýrslu og á wiki. Áætla 2 klst
-_29/11/2019 10:19_ - Bergur - Pússa viðtals töflurnar  
+_29/11/2019 10:14_ - Alexander fínpússa  skýrslu, áætla 4 klukkustundir.  
+_29/11/2019 10:19_ - Daníel, Róbert - Klára að ganga frá klasariti í skýrslu og á wiki. Áætla 2 klst.  
+_29/11/2019 10:19_ - Bergur - Pússa viðtals töflurnar.  
 _29/11/2019 10:19_ - Róbert - Uppfæri wiki fyrir stöðurit.  
 _29/11/2019 11:28_ - Daníel, Róbert - Klára frágang klasarits, í skýrslu og á wiki.  
 _29/11/2019 11:24_ - INFO - Hópurinn ákvað að sleppa notendaviðtölum þar sem að ekki var búið að negla niður 
  útfærslu á viðmóti forrits.  
 _29/11/2019 11:55_ - Arnar - Endurgera wireframe með fleiri sub-menus til að koma fyrir fleiri möguleikum.  
-_29/11/2019 14:00_ - Allir, endurhanna einföld wireframes
-_29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
+_29/11/2019 14:00_ - Allir, endurhanna einföld wireframes.  
+_29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in.  
 
 **Samantekt:**
 * Fyrsta uppkast af skýrslunni klárað
@@ -150,11 +150,11 @@ _29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 * Skammta verkefni á milli hópmeðlima
 * Æfing í vinnslu með git
 
-_02/12/2019 9:20 - Daníel - Byrja að vinna í aðalvalmynd, login og create valmynd
-_02/12/2019 9:40 - Alexander- Byrja að vinna í update data UI .  
-_02/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum .  
+_02/12/2019 9:20_ - Daníel - Byrja að vinna í aðalvalmynd, login og create valmynd.  
+_02/12/2019 9:40_ - Alexander- Byrja að vinna í update data UI.  
+_02/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum.  
 _02/12/2019 10:30_ - Arnar, Róbert - Byrjuðu að vinna í IO klösum.  
-_02/12/2019 12:00 - Bergur - View Data UI . 
+_02/12/2019 12:00_ - Bergur - View Data UI.  
 
 **Samantekt:**
 * Byrjuðum að vinna í forritinu sjá*lfu, engin sérstök markmið sett fyrir.  
@@ -166,10 +166,10 @@ _02/12/2019 12:00 - Bergur - View Data UI .
 * Komast langt með að hanna beinagrind UI klasa
 
 _03/12/2019 8:04_ - INFO - Annar dagurinn í viku tvö. Engin kaffivél komin í vinnuherbergið. Engin fyrirsjáanleg framtíð með þessum hóp. 😭  
-_03/12/2019 8:14_ - Róbert - Vinn áfram með IO klasa  
-_03/12/2019 9:25_ - Arnar - áframhald með að vinna með IO klasa  
-_03/12/2019 10:00_ - Alexander- áframhaldi með update klasann fyrir UI  
-_03/12/2019 10:30_ - Bergur - Halda áfram með View kasann fyrir UI   
-_03/12/2019 11:00_ - Daníel - Leggja lokahendur á aðalvalmynd, login of create valmynd
-_03/12/2019 13:15_ - Daníel - Kláraði Aðalvalmynd, login og create valmynd í bili
-_03/12/2019 13:20_ - Daníel - Byrja á vinnsluklasa fyrir Flights
+_03/12/2019 8:14_ - Róbert - Vinn áfram með IO klasa.  
+_03/12/2019 9:25_ - Arnar - áframhald með að vinna með IO klasa.  
+_03/12/2019 10:00_ - Alexander- áframhaldi með update klasann fyrir UI.  
+_03/12/2019 10:30_ - Bergur - Halda áfram með View kasann fyrir UI.  
+_03/12/2019 11:00_ - Daníel - Leggja lokahendur á aðalvalmynd, login of create valmynd.  
+_03/12/2019 13:15_ - Daníel - Kláraði Aðalvalmynd, login og create valmynd í bili.  
+_03/12/2019 13:20_ - Daníel - Byrja á vinnsluklasa fyrir Flights.  
