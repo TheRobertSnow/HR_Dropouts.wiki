@@ -149,4 +149,5 @@ _29/11/2019 15:00_ - Notendaprófanir framkvæmdar með einföldu wireframe-in
 
 _2/12/2019 9:40 - Alexander- Byrja að vinna í update data UI . 
 _2/12/2019 9:48_ - Arnar - Kláraði uppsetningu á skjölum . 
+_2/12/2019 10:30_ - Arnar, Róbert - Byrjuðu að vinna í IO klösum.  
 _2/12/2019 12:00 - Bergur - View Data UI . 
