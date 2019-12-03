@@ -162,7 +162,9 @@ _2/12/2019 12:00 - Bergur - View Data UI .
 ## 3. Des
 **Markmið dagsins:**
 * Koma virkni frá IO klösum yfir til UI klasa
+* Komast langt með að hanna beinagrind UI klasa
 
 _3/12/2019 8:04_ - INFO - Annar dagurinn í viku tvö. Engin kaffivél komin í vinnuherbergið. Engin fyrirsjáanleg framtíð með þessum hóp. 😭  
 _3/12/2019 8:14_ - Róbert - Vinn áfram með IO klasa  
 _3/12/2019 9:25_ - Arnar - áframhald með að vinna með IO klasa  
+_3/12/2019 10:00_ - Alexander- áframhaldi með update klasann fyrir UI  
