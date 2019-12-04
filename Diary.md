@@ -181,3 +181,8 @@ _03/12/2019 15:00_ - Alexander- Kláraði beinagrindina fyrir update menu og sub
 * IO klasar í vinnslu.
 * API tenging milli LL og IO skoðuð og gert nokkrar tilraunir.
 * Byrjað að vinna í LL klösum.
+
+## 4. Des
+**Markmið dagsins:**
+
+_04/12/2019 8:47_ - INFO - Kaffivél er nú komin í vinnuherbergi. Framtíðin er björt og geymir í sér hamingju ☕️
