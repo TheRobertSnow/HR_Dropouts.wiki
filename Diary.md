@@ -197,4 +197,4 @@ _04/12/2019 13:30_ - Daníel - Create klasi tilbúinn.
 _04/12/2019 13:40_ - Daníel - Breyta view klasa til að hann henti betur virkni forritsins.  
 _04/12/2019 14:00_ - Alexander- Model klasar kláraðir.  
 _04/12/2019 14:00_ - Alexander- Byrja á VoyagoIO.py.  
-_04/12/2019 16:15_ - Daníel - Create klasi tilbúinn.  
+_04/12/2019 16:15_ - Daníel - View klasi tilbúinn.  
