@@ -190,3 +190,4 @@ _03/12/2019 15:00_ - Alexander- Kláraði beinagrindina fyrir update menu og sub
 _04/12/2019 8:47_ - INFO - Kaffivél er nú komin í vinnuherbergi. Framtíðin er björt og geymir í sér hamingju ☕️  
 _04/12/2019 8:51_ - Róbert - Held áfram með IO klasa.  
 _04/12/2019 10:43_ - Róbert - Klára WorkerIO.py  
+-04/12/2019 11:06_ - Bergur - View.py Finished (föllin sem þurfa gögn úr öðrum filum virka auðvitað ekki)
