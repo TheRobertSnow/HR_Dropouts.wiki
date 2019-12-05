@@ -190,6 +190,7 @@ _03/12/2019 15:00_ - Alexander- Kláraði beinagrindina fyrir update menu og sub
 _04/12/2019 8:47_ - INFO - Kaffivél er nú komin í vinnuherbergi. Framtíðin er björt og geymir í sér hamingju ☕️.  
 <img src="https://i.imgur.com/ov36dD6.jpg" width="150"/>  
 _04/12/2019 8:51_ - Róbert - Held áfram með IO klasa.  
+_04/12/2019 9:50_ - Arnar - Áframhald að koma virkni í create Airplane  
 _04/12/2019 10:00_ - Alexander- Gera model klasa.   
 _04/12/2019 10:43_ - Róbert - Klára WorkerIO.py.  
 _04/12/2019 11:06_ - Bergur - View.py Finished (föllin sem þurfa gögn úr öðrum filum virka auðvitað ekki).  
@@ -198,10 +199,22 @@ _04/12/2019 13:30_ - Daníel - Create klasi tilbúinn.
 _04/12/2019 13:40_ - Daníel - Breyta view klasa til að hann henti betur virkni forritsins.  
 _04/12/2019 14:00_ - Alexander- Model klasar kláraðir.  
 _04/12/2019 14:00_ - Alexander- Byrja á VoyagoIO.py.  
+_04/12/2019 16:00_ - Arnar - Create Airplane virkni kláruð og unnið í að koma þeirri virkni á development  
 _04/12/2019 16:15_ - Daníel - View klasi tilbúinn.  
 
 **Samantekt:**
 * Náðum að tengja saman API klasana við viðeigandi klasa.
 * Kláruðum IO klasa.
 * Byrjuðum á LL klösum.
+* 1 Virkni í kerfinu kláruð (Create Airplane)
 * Sameinuðum alla vinnuna í development branch
+
+## 5. Des
+**Markmið dagsins:**
+* Klára alla virkni tengt Airplane (view, create, update)
+* Byrja á virkni tengt öllum csv skrám.
+* Klára að tengja IO og LL lög.
+
+_05/12/2019 07:50_ - Arnar - Error checking í create airplane virkni.  
+_05/12/2019 08:20_ - Arnar - Skipuleggja vinnu dagsins.  
+_05/12/2019 08:50_ - Arnar - Byrja í View Airplanes virkni.  
