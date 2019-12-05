@@ -218,3 +218,5 @@ _04/12/2019 16:15_ - Daníel - View klasi tilbúinn.
 _05/12/2019 07:50_ - Arnar - Error checking í create airplane virkni.  
 _05/12/2019 08:20_ - Arnar - Skipuleggja vinnu dagsins.  
 _05/12/2019 08:50_ - Arnar - Byrja í View Airplanes virkni.  
+_05/12/2019 09:40_ - Daníel - Mættur og tilbúinn í tuskið, á að klára allt sem tengist flight, þannig að fer að dunda mér í því.  
+
