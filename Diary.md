@@ -233,4 +233,5 @@ _06/12/2019 00:55_ - Róbert - Fékk tengingu milli UIAPI og WorkerIO.
 _06/12/2019 02:00_ - Róbert - Spjalla við Gylfa og fæ góðar ábendingar frá honum.  
 _06/12/2019 03:18_ - Róbert - Geri samantekt fyrir daginn.  
 _06/12/2019 03:45_ - Róbert - Byrja að vinna í Airplane.  
-_06/12/2019 05:47_ - Róbert - Klára Airplane og byrja að vinna á Flight.
+_06/12/2019 05:47_ - Róbert - Klára Airplane og byrja að vinna á Flight.  
+_06/12/2019 06:54_ - Róbert - Klára Flight og byrja að vinna á FlightRoute.  
