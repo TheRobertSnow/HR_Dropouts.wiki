@@ -219,6 +219,17 @@ _05/12/2019 07:50_ - Arnar - Error checking í create airplane virkni.
 _05/12/2019 08:20_ - Arnar - Skipuleggja vinnu dagsins.  
 _05/12/2019 08:50_ - Arnar - Byrja í View Airplanes virkni.  
 _05/12/2019 09:40_ - Daníel - Mættur og tilbúinn í tuskið, á að klára allt sem tengist flight, þannig að fer að dunda mér í því.  
+_05/12/2019 19:00_ - Allir - Samtal um hvernig á að skipuleggja okkur betur  
+_05/12/2019 21:30_ - Róbert - Byrja að endurskrifa WorkerIO og tengingu allt frá UI niður á IO klasann.  
+_05/12/2019 11:34_ - Róbert - Klára að fá WorkerIO til að lesa/skrifa/uppfæra gögn og búa til tilvik af worker.   
 
 **Samantekt:**
 * Komumst að því að við erum vonlausir í að skipuleggja okkur.
+
+## 6. Des
+**Markmið dagsins:**
+
+_06/12/2019 00:55_ - Róbert - Fékk tengingu milli UIAPI og WorkerIO.  
+_06/12/2019 02:00_ - Róbert - Spjalla við Gylfa og fæ góðar ábendingar frá honum.  
+_06/12/2019 03:18_ - Róbert - Geri samantekt fyrir daginn.  
+_06/12/2019 03:45_ - Róbert - Byrja fer að vinna í Airplane. 
