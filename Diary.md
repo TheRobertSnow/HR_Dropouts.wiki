@@ -236,4 +236,5 @@ _06/12/2019 03:18_ - Róbert - Geri samantekt fyrir daginn.
 _06/12/2019 03:45_ - Róbert - Byrja að vinna í Airplane.  
 _06/12/2019 05:47_ - Róbert - Klára Airplane og byrja að vinna á Flight.  
 _06/12/2019 06:54_ - Róbert - Klára Flight og byrja að vinna á FlightRoute. 
-_06/12/2019 10:00_ - Alexander - Laga update UI 
+_06/12/2019 10:00_ - Alexander og Daníel - Laga update UI 
+_06/12/2019 14:00_ - Alexander og Daníel - Búnir að uppfæra update UI, byrja á að gera föll fyrir UIAPI.
