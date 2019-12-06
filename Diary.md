@@ -219,6 +219,7 @@ _05/12/2019 07:50_ - Arnar - Error checking í create airplane virkni.
 _05/12/2019 08:20_ - Arnar - Skipuleggja vinnu dagsins.  
 _05/12/2019 08:50_ - Arnar - Byrja í View Airplanes virkni.  
 _05/12/2019 09:40_ - Daníel - Mættur og tilbúinn í tuskið, á að klára allt sem tengist flight, þannig að fer að dunda mér í því.  
+_05/12/2019 10:00_ - Alexander - Vinna í Worker LL, Worker IO og tengingunum þess á milli laganna
 _05/12/2019 19:00_ - Allir - Samtal um hvernig á að skipuleggja okkur betur  
 _05/12/2019 21:30_ - Róbert - Byrja að endurskrifa WorkerIO og tengingu allt frá UI niður á IO klasann.  
 _05/12/2019 11:34_ - Róbert - Klára að fá WorkerIO til að lesa/skrifa/uppfæra gögn og búa til tilvik af worker.   
@@ -234,4 +235,5 @@ _06/12/2019 02:00_ - Róbert - Spjalla við Gylfa og fæ góðar ábendingar fr�
 _06/12/2019 03:18_ - Róbert - Geri samantekt fyrir daginn.  
 _06/12/2019 03:45_ - Róbert - Byrja að vinna í Airplane.  
 _06/12/2019 05:47_ - Róbert - Klára Airplane og byrja að vinna á Flight.  
-_06/12/2019 06:54_ - Róbert - Klára Flight og byrja að vinna á FlightRoute.  
+_06/12/2019 06:54_ - Róbert - Klára Flight og byrja að vinna á FlightRoute. 
+_06/12/2019 10:00_ - Alexander - Laga update UI 
