@@ -237,8 +237,14 @@ _06/12/2019 03:45_ - Róbert - Byrja að vinna í Airplane.
 _06/12/2019 05:47_ - Róbert - Klára Airplane og byrja að vinna á Flight.  
 _06/12/2019 06:54_ - Róbert - Klára Flight og byrja að vinna á FlightRoute. 
 _06/12/2019 10:00_ - Alexander og Daníel - Laga update UI 
-_06/12/2019 14:00_ - Alexander, Bergur og Daníel - Búnir að uppfæra update UI, byrja á að gera föll fyrir UIAPI.
-_06/12/2019 19:00_ - Alexander, Bergur og Daníel - Búnir að gera föll fyrir UIAPI.
-_06/12/2019 19:00_ - Alexander - Gera tengingar í gegn fyrir Workers
+_06/12/2019 14:00_ - Alexander, Bergur og Daníel - Búnir að uppfæra update UI, byrja á að gera föll fyrir UIAPI.  
+_06/12/2019 19:00_ - Alexander, Bergur og Daníel - Búnir að gera föll fyrir UIAPI.  
+_06/12/2019 19:00_ - Alexander - Gera tengingar í gegn fyrir Workers  
+
+## 8. Des
+**Markmið dagsins:**
+* Vinna upp vinnuna sem ég (Arnar) missti útaf ælupesti :sweat:
+
+_08/12/2019 13:50_ - Arnar - Skoða hvað hópurin gerði og áætla hvað þarf að gera næst.  
 
 
