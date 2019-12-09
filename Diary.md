@@ -246,6 +246,7 @@ _06/12/2019 19:00_ - Alexander - Gera tengingar í gegn fyrir Workers
 * Vinna upp vinnuna sem ég (Arnar) missti útaf ælupesti :sweat:
 
 _08/12/2019 13:50_ - Arnar - Skoða hvað hópurin gerði og áætla hvað þarf að gera næst.  
+_08/12/2019 16:00_ - Arnar - Talað við hópinn og uppfærður á nýjustu breytingum á kerfinu og unnið að airplaneLL
 
 **Samantekt:**
 * Arnar gerði stuff 👍 
