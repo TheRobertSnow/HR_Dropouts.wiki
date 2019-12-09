@@ -255,5 +255,5 @@ _08/12/2019 13:50_ - Arnar - Skoða hvað hópurin gerði og áætla hvað þarf
 * Klára A kröfur
 
 _09/12/2019 8:09_ - Róbert - Held áfram með IO klasa
-_09/12/2019 9:29_ - INFO - Var að fatta að það gleymdist kaffivél 😭 
+_09/12/2019 9:29_ - INFO - Var að fatta að það gleymdist kaffivél 😭   
 _09/12/2019 10:00_ - Alexander og Daníel- Halda áfram að vinna í UI og UIAPI
