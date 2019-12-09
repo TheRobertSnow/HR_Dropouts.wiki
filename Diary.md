@@ -247,4 +247,11 @@ _06/12/2019 19:00_ - Alexander - Gera tengingar í gegn fyrir Workers
 
 _08/12/2019 13:50_ - Arnar - Skoða hvað hópurin gerði og áætla hvað þarf að gera næst.  
 
+**Samantekt:**
+* Arnar gerði stuff 👍 
 
+## 9. Des
+**Markmið dagsins:**
+* Klára A kröfur
+
+_09/12/2019 8:09_ - Róbert - Held áfram með IO klasa
