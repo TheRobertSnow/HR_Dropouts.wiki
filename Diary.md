@@ -8,6 +8,12 @@
 [30. Nov](#30-nov)    
 [2. Des](#2-des)  
 [3. Des](#3-des)  
+[4. Des](#4-des)  
+[5. Des](#5-des)  
+[6. Des](#6-des)  
+[8. Des](#8-des)  
+[9. Des](#9-des)  
+[10. Des](#10-des)  
 ## 25. Nov
 **Markmið dagsins:**
 * Byrja á klasariti
@@ -262,3 +268,18 @@ _09/12/2019 12:00_ - Bergur - Reyna að gera eitthvað í LL
 _09/12/2019 12:15_ - Arnar - halda áfram með Airplane LL og Airplane IO  
 _09/12/2019 14:42_ - Róbert - Klára að uppfæra IO klasa, eina sem á eftir núna á IO layer er að útfæra methods frá IOAPI.  
 _09/12/2019 15:40_ - Arnar - byrja að vinna í VoyageLL
+_09/12/2019 16:30_ - Arnar - Hætt við að vinna í Voyage, ætlum að klára alla hina virkni fyrst. Fer í að uppfæra Update.py frekar.  
+_09/12/2019 22:55_ - Arnar -Update.py langt komið en developer branch er með "operational" prototýpu.  
+
+**Samantekt**
+* workerLL langt komin á bara eftir að koma því yfir á developer.
+* Flest virkni komin nema allt sem tengist Voyage.
+
+## 10. Des
+**Markmið dagsins:**
+* Henda workerLL virkni yfir á dev.
+* Klára VoyageLL og IO.
+* Læra á DATETIME python module.
+* Útfæra virkni á hvaða flights eru búnar, í gangi og framundan.
+* Renna yfir allar A kröfur og búa til check-list yfir þær.
+* Renna yfir hvaða virkni er komin, hvað er í vinnslu og hvað vantar út frá prototýpu á developer.
