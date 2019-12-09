@@ -259,4 +259,4 @@ _09/12/2019 8:09_ - Róbert - Held áfram með IO klasa
 _09/12/2019 9:29_ - INFO - Var að fatta að það gleymdist kaffivél 😭   
 _09/12/2019 10:00_ - Alexander og Daníel- Halda áfram að vinna í UI og UIAPI  
 _09/12/2019 12:00_ -Bergur - Reyna að gera eitthvað í LL
-_09/12/2019 14:42_ - Róbert - Klára að uppfæra IO klasa, eina sem á eftir núna er að útfæra methods frá IOAPI.
+_09/12/2019 14:42_ - Róbert - Klára að uppfæra IO klasa, eina sem á eftir núna á IO layer er að útfæra methods frá IOAPI.
