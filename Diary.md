@@ -255,7 +255,7 @@ _08/12/2019 16:00_ - Arnar - Talað við hópinn og uppfærður á nýjustu brey
 **Markmið dagsins:**
 * Klára A kröfur
 
-_09/12/2019 8:09_ - Róbert - Held áfram með IO klasa
+_09/12/2019 8:09_ - Róbert - Held áfram með IO klasa  
 _09/12/2019 9:29_ - INFO - Var að fatta að það gleymdist kaffivél 😭   
 _09/12/2019 10:00_ - Alexander og Daníel- Halda áfram að vinna í UI og UIAPI  
 _09/12/2019 12:00_ - Bergur - Reyna að gera eitthvað í LL  
