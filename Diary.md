@@ -283,3 +283,5 @@ _09/12/2019 22:55_ - Arnar -Update.py langt komið en developer branch er með "
 * Útfæra virkni á hvaða flights eru búnar, í gangi og framundan.
 * Renna yfir allar A kröfur og búa til check-list yfir þær.
 * Renna yfir hvaða virkni er komin, hvað er í vinnslu og hvað vantar út frá prototýpu á developer.
+  
+_10/12/19 07:50_ - Arnar - Halda áfram að testa update.py UI  
