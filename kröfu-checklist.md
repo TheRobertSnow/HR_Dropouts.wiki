@@ -1,11 +1,11 @@
 ## A Kröfur
 
 * Ferðastjórar geta skráð inn vinnuferðir/flugferðir
-* Hægt að bæta við nýjum starfsmanni
-* Hægt að skrá tengilið fyrir áfangastað
+* ~~Hægt að bæta við nýjum starfsmanni~~
+* ~~Hægt að skrá tengilið fyrir áfangastað~~
 * Hægt að breyta tengilið fyrir hvern áfangastað
-* Hægt að bæta við nýjum áfangastað
-* Hægt að lista alla áfangastaði
+* ~~Hægt að bæta við nýjum áfangastað~~
+* ~~Hægt að lista alla áfangastaði~~
 * Ekki hægt að skrá starfsmann í fleiri en eina vinnuferð á sama degi
 * Verða að vera a.m.k. tveir flugmenn og a.m.k. einn flugþjónn í hverri vinnuferð, þar af skal einn þeirra að vera flugstjóri, og amk. einn flugþjón, þar af skal einn vera yfirflugþjónn
 * Hægt að skrá inn vinnuferð án starfsmannaupplýsinga
@@ -15,16 +15,16 @@
 * Hægt að lista starfsmenn sem eru að vinna ákveðin dag og til hvaða áfangastaðar þeir eru að fara
 * Hægt að birta prentvænt vinnuyfirlit sem sýnir alla vinnuferðir starfsmannsins í ákveðinni viku
 * Hægt að breyta upplýsingum starfsmanna
-* Ekki hægt að breyta nafni og kennitölu starfsmanns
+* ~~Ekki hægt að breyta nafni og kennitölu starfsmanns~~
 * Hægt að lista allar vinnuferðir á ákveðnum degi og gefa til kynna hvort að þær séu fullmannaðar eða ekki
 * Lista allar vinnuferðir í ákveðinni viku og gefa til kynna hvort að þær séu fullmannaðar eða ekki
-* Hægt að lista alla starfsmenn
-* Hægt að lista alla flugmenn
-* Hægt að lista alla flugþjóna
-* Hægt að lista upplýsingar um ákveðinn starfsmann
-* Breytingar vistast jafnóðum en ekki bara eftir skipunum notanda
+* ~~Hægt að lista alla starfsmenn~~
+* ~~Hægt að lista alla flugmenn~~
+* ~~Hægt að lista alla flugþjóna~~
+* ~~Hægt að lista upplýsingar um ákveðinn starfsmann~~
+* ~~Breytingar vistast jafnóðum en ekki bara eftir skipunum notanda~~
 
-0/23 A kröfur 👍   
+10/23 A kröfur 👍   
 
 ## B kröfur
 
