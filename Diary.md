@@ -205,7 +205,7 @@ _04/12/2019 13:30_ - Daníel - Create klasi tilbúinn.
 _04/12/2019 13:40_ - Daníel - Breyta view klasa til að hann henti betur virkni forritsins.  
 _04/12/2019 14:00_ - Alexander- Model klasar kláraðir.  
 _04/12/2019 14:00_ - Alexander- Byrja á VoyagoIO.py.  
-_04/12/2019 16:00_ - Arnar - Create Airplane virkni kláruð og unnið í að koma þeirri virkni á development  
+_04/12/2019 16:00_ - Arnar - Create Airplane virkni kláruð og unnið í að koma þeirri virkni á development.  
 _04/12/2019 16:15_ - Daníel - View klasi tilbúinn.  
 
 **Samantekt:**
@@ -225,8 +225,8 @@ _05/12/2019 07:50_ - Arnar - Error checking í create airplane virkni.
 _05/12/2019 08:20_ - Arnar - Skipuleggja vinnu dagsins.  
 _05/12/2019 08:50_ - Arnar - Byrja í View Airplanes virkni.  
 _05/12/2019 09:40_ - Daníel - Mættur og tilbúinn í tuskið, á að klára allt sem tengist flight, þannig að fer að dunda mér í því.  
-_05/12/2019 10:00_ - Alexander - Vinna í Worker LL, Worker IO og tengingunum þess á milli laganna
-_05/12/2019 19:00_ - Allir - Samtal um hvernig á að skipuleggja okkur betur  
+_05/12/2019 10:00_ - Alexander - Vinna í Worker LL, Worker IO og tengingunum þess á milli laganna.  
+_05/12/2019 19:00_ - Allir - Samtal um hvernig á að skipuleggja okkur betur.  
 _05/12/2019 21:30_ - Róbert - Byrja að endurskrifa WorkerIO og tengingu allt frá UI niður á IO klasann.  
 _05/12/2019 11:34_ - Róbert - Klára að fá WorkerIO til að lesa/skrifa/uppfæra gögn og búa til tilvik af worker.   
 
@@ -242,10 +242,10 @@ _06/12/2019 03:18_ - Róbert - Geri samantekt fyrir daginn.
 _06/12/2019 03:45_ - Róbert - Byrja að vinna í Airplane.  
 _06/12/2019 05:47_ - Róbert - Klára Airplane og byrja að vinna á Flight.  
 _06/12/2019 06:54_ - Róbert - Klára Flight og byrja að vinna á FlightRoute. 
-_06/12/2019 10:00_ - Alexander og Daníel - Laga update UI 
+_06/12/2019 10:00_ - Alexander og Daníel - Laga update UI.  
 _06/12/2019 14:00_ - Alexander, Bergur og Daníel - Búnir að uppfæra update UI, byrja á að gera föll fyrir UIAPI.  
 _06/12/2019 19:00_ - Alexander, Bergur og Daníel - Búnir að gera föll fyrir UIAPI.  
-_06/12/2019 19:00_ - Alexander - Gera tengingar í gegn fyrir Workers  
+_06/12/2019 19:00_ - Alexander - Gera tengingar í gegn fyrir Workers.  
 
 ## 8. Des
 **Markmið dagsins:**
@@ -261,13 +261,13 @@ _08/12/2019 16:00_ - Arnar - Talað við hópinn og uppfærður á nýjustu brey
 **Markmið dagsins:**
 * Klára A kröfur
 
-_09/12/2019 8:09_ - Róbert - Held áfram með IO klasa  
-_09/12/2019 9:29_ - INFO - Var að fatta að það gleymdist kaffivél 😭   
-_09/12/2019 10:00_ - Alexander og Daníel- Halda áfram að vinna í UI og UIAPI  
-_09/12/2019 12:00_ - Bergur - Reyna að gera eitthvað í LL  
-_09/12/2019 12:15_ - Arnar - halda áfram með Airplane LL og Airplane IO  
+_09/12/2019 8:09_ - Róbert - Held áfram með IO klasa.  
+_09/12/2019 9:29_ - INFO - Var að fatta að það gleymdist kaffivél 😭.   
+_09/12/2019 10:00_ - Alexander og Daníel- Halda áfram að vinna í UI og UIAPI.  
+_09/12/2019 12:00_ - Bergur - Reyna að gera eitthvað í LL.  
+_09/12/2019 12:15_ - Arnar - halda áfram með Airplane LL og Airplane IO.  
 _09/12/2019 14:42_ - Róbert - Klára að uppfæra IO klasa, eina sem á eftir núna á IO layer er að útfæra methods frá IOAPI.  
-_09/12/2019 15:40_ - Arnar - byrja að vinna í VoyageLL
+_09/12/2019 15:40_ - Arnar - byrja að vinna í VoyageLL.  
 _09/12/2019 16:30_ - Arnar - Hætt við að vinna í Voyage, ætlum að klára alla hina virkni fyrst. Fer í að uppfæra Update.py frekar.  
 _09/12/2019 22:55_ - Arnar -Update.py langt komið en developer branch er með "operational" prototýpu.  
 
@@ -284,5 +284,8 @@ _09/12/2019 22:55_ - Arnar -Update.py langt komið en developer branch er með "
 * Renna yfir allar A kröfur og búa til check-list yfir þær.
 * Renna yfir hvaða virkni er komin, hvað er í vinnslu og hvað vantar út frá prototýpu á developer.
   
-_10/12/19 07:50_ - Arnar - Halda áfram að testa update.py UI  
-_10/12/19 11:00_ - Arnar - Búa til checklist yfir kröfum rétt fyrir storminn ☃️   
+_10/12/2019 07:50_ - Arnar - Halda áfram að testa update.py UI.  
+_10/12/2019 08:15_ - Daníel - Byrja að klára alla virkni tengda Flight og FlightRoute í öllum layers.  
+_10/12/2019 11:00_ - Arnar - Búa til checklist yfir kröfum rétt fyrir storminn ☃️.   
+_10/12/2019 12:50_ - Daníel - Öll virkni virk, smá fínpússun eftir, en allar a og b kröfur tengdar Flight og FlightRoute uppfylltar.  
+_10/12/2019 12:52_ - Daníel - STORM INCOMING, TIME TO GO HOME AND WATCH A CHRISTMAS MOVIE WITH SNACKS, Danni out.    
