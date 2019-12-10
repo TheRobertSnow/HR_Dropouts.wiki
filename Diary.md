@@ -285,8 +285,10 @@ _09/12/2019 22:55_ - Arnar -Update.py langt komið en developer branch er með "
 * Renna yfir hvaða virkni er komin, hvað er í vinnslu og hvað vantar út frá prototýpu á developer.
   
 _10/12/2019 07:50_ - Arnar - Halda áfram að testa update.py UI.  
+_10/12/2019 08:05_ - Róbert - Fínpússa getFlightNumber.   
 _10/12/2019 08:15_ - Daníel - Byrja að klára alla virkni tengda Flight og FlightRoute í öllum layers.  
 _10/12/2019 08:30_ - Alexander- Klára update worker!  
 _10/12/2019 11:00_ - Arnar - Búa til checklist yfir kröfum rétt fyrir storminn ☃️.   
 _10/12/2019 12:50_ - Daníel - Öll virkni virk, smá fínpússun eftir, en allar a og b kröfur tengdar Flight og FlightRoute uppfylltar.  
-_10/12/2019 12:52_ - Daníel - STORM INCOMING, TIME TO GO HOME AND WATCH A CHRISTMAS MOVIE WITH SNACKS, Danni out.    
+_10/12/2019 12:52_ - Daníel - STORM INCOMING, TIME TO GO HOME AND WATCH A CHRISTMAS MOVIE WITH SNACKS, Danni out.  
+_10/12/2019 19:43_ - Róbert - Fer í að vinna í create voyage.   
