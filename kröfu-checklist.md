@@ -3,7 +3,7 @@
 * Ferðastjórar geta skráð inn vinnuferðir/flugferðir
 * ~~Hægt að bæta við nýjum starfsmanni~~
 * ~~Hægt að skrá tengilið fyrir áfangastað~~
-* Hægt að breyta tengilið fyrir hvern áfangastað
+* ~~Hægt að breyta tengilið fyrir hvern áfangastað~~
 * ~~Hægt að bæta við nýjum áfangastað~~
 * ~~Hægt að lista alla áfangastaði~~
 * Ekki hægt að skrá starfsmann í fleiri en eina vinnuferð á sama degi
@@ -24,15 +24,15 @@
 * ~~Hægt að lista upplýsingar um ákveðinn starfsmann~~
 * ~~Breytingar vistast jafnóðum en ekki bara eftir skipunum notanda~~
 
-10/23 A kröfur 👍   
+11/23 A kröfur 👍   
 
 ## B kröfur
 
 * Hægt að skrá inn nýja flugvél
-* Hvert flug verður að fá einkvæmt flugnúmer
-* Hverjum áfangastað er gefið tveggja stafa tala, s.s. NAXXY og svo er hvert flug til þess áfangastaðar frá Íslandi á hverjum degi númerað í næstu lausu slétta tölu stærri eða jafnt og 0, s.s. NAXX0. svo er hvert flug til þess áfangastaðar
-* Aldrei mega tvö flug frá Íslandi hafa sama brottfarartíma 
-* Format flugnúmers verður að vera NA og svo 3 tölustafir, t.d. NA123
+* ~~Hvert flug verður að fá einkvæmt flugnúmer~~
+* ~~Hverjum áfangastað er gefið tveggja stafa tala, s.s. NAXXY og svo er hvert flug til þess áfangastaðar frá Íslandi á hverjum degi númerað í næstu lausu slétta tölu stærri eða jafnt og 0, s.s. NAXX0. svo er hvert flug til þess áfangastaðar~~
+* ~~Aldrei mega tvö flug frá Íslandi hafa sama brottfarartíma~~
+* ~~Format flugnúmers verður að vera NA og svo 3 tölustafir, t.d. NA123~~
 * Hægt að bæta við flugvélategund í skráningu flugmanna
 * Hægt að sýna alla flugmenn sem hafa leyfi á ákveðnar flugvélar
 * Flugmenn geta bara haft leyfi til þess að fljúga eina flugvélategund í einu
@@ -41,7 +41,7 @@
 * Hægt að lista flugnúmer beggja flugferða í vinnuferð
 * Hægt að lista fjölda lausra sæti og lista sæti sem eru seld í vinnuferð
 * Hægt að sýna alla flugmenn raðað eftir flugvélategund
-* Hægt að breyta nafni og/eða neyðarsímanúmeri tengiliðar
+* ~~Hægt að breyta nafni og/eða neyðarsímanúmeri tengiliðar~~
 * Hægt að sýna stöðuna á vinnuferð miðað við dags. og tíma núna. T.d. ferð gæti verið a) lokið, b)
 * lent ytra, c) í loftinu eða d) ekki hafin
 * Lista allar flugvélar flugfélagsins og sýna stöðu þeirra miðað við ákveðna dags. og tíma. Það sem sýna ætti er:
@@ -50,7 +50,7 @@
    3. Flugnúmer flugferðar ef hún er í loftinu.
    4. Nafn, týpu og sætafjölda.
 
-0/17 B kröfur 🔥 
+5/17 B kröfur 🔥 
 ## C Kröfur
 * Birta flugvél sem hefur flogið lengst (ef tími gefst) (ef tími gefst)SS
 * Hægt að birta vinsælasta áfangastaðinn (sér klasi?)
