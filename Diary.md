@@ -300,3 +300,4 @@ _10/12/2019 19:43_ - Róbert - Fer í að vinna í create voyage.
 **Markmið dagsins:**  
 _11/12/2019 08:14_ - Róbert - Held áfram með create voyage.  
 _11/12/2019 09:44_ - Bergur - Ákveða hvað ég geri út frá Akröfum.  
+_11/12/2019 09:30_ - Alexander- Held áfram með að klára Workers, s.s. sjá unavailable og available workers á ákveðnum degi 
