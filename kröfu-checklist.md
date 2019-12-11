@@ -24,7 +24,7 @@
 * ~~Hægt að lista upplýsingar um ákveðinn starfsmann~~
 * ~~Breytingar vistast jafnóðum en ekki bara eftir skipunum notanda~~
 
-11/23 A kröfur 👍   
+12/23 A kröfur 👍   
 
 ## B kröfur
 
