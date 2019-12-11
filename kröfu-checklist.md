@@ -50,7 +50,7 @@
    3. Flugnúmer flugferðar ef hún er í loftinu.
    4. Nafn, týpu og sætafjölda.
 
-7/17 B kröfur 🔥 
+8/17 B kröfur 🔥 
 ## C Kröfur
 * Birta flugvél sem hefur flogið lengst (ef tími gefst) (ef tími gefst)SS
 * Hægt að birta vinsælasta áfangastaðinn (sér klasi?)
