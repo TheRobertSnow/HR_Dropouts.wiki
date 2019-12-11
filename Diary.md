@@ -302,10 +302,13 @@ _10/12/2019 19:43_ - Róbert - Fer í að vinna í create voyage.
 * Klára A kröfur.
 * Error checka það sem er komið.
 
-_11/12/2019 08:14_ - Róbert - Held áfram með create voyage.  
+_11/12/2019 08:14_ - Róbert - Held áfram með create voyage. 
+_11/12/2019 08:30_ - Daníel - Hjálpa Róbert með create voyage.  
 _11/12/2019 09:44_ - Bergur - Ákveða hvað ég geri út frá Akröfum.  
-_11/12/2019 09:30_ - Alexander- Held áfram með að klára Workers, s.s. sjá unavailable og available workers á ákveðnum degi
+_11/12/2019 09:30_ - Alexander - Held áfram með að klára Workers, s.s. sjá unavailable og available workers á ákveðnum degi.  
 _11/12/2019 10:30_ - Arnar - Error checka í UI.  
-_11/12/2019 ca14:00 - Bergur, Alexander - fixa errorana sem Arnar finnur  
-_11/12/2019 15:00_ - Arnar - Byrja í add crew í vinnuferð
-
+_11/12/2019 14:00_ - Bergur, Alexander - fixa errorana sem Arnar finnur.  
+_11/12/2019 15:00_ - Daníel, Róbert - create voyage orðið virkt á eftir að error checka allt saman.  
+_11/12/2019 15:01_ - Daníel - Hjálpa Alla með Workers, available og unavailable.  
+_11/12/2019 15:00_ - Arnar - Byrja í add crew í vinnuferð.  
+_11/12/2019 21:19_ - Daníel - Worker dæmið tilbúið og A kröfur orðnar einni eða 2 færri \( ﾟヮﾟ)/.  
