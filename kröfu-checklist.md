@@ -33,7 +33,7 @@
 * ~~Hverjum áfangastað er gefið tveggja stafa tala, s.s. NAXXY og svo er hvert flug til þess áfangastaðar frá Íslandi á hverjum degi númerað í næstu lausu slétta tölu stærri eða jafnt og 0, s.s. NAXX0. svo er hvert flug til þess áfangastaðar~~
 * ~~Aldrei mega tvö flug frá Íslandi hafa sama brottfarartíma~~
 * ~~Format flugnúmers verður að vera NA og svo 3 tölustafir, t.d. NA123~~
-* Hægt að bæta við flugvélategund í skráningu flugmanna
+* ~~Hægt að bæta við flugvélategund í skráningu flugmanna~~
 * Hægt að sýna alla flugmenn sem hafa leyfi á ákveðnar flugvélar
 * Flugmenn geta bara haft leyfi til þess að fljúga eina flugvélategund í einu
 * Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir 
@@ -50,7 +50,7 @@
    3. Flugnúmer flugferðar ef hún er í loftinu.
    4. Nafn, týpu og sætafjölda.
 
-5/17 B kröfur 🔥 
+7/17 B kröfur 🔥 
 ## C Kröfur
 * Birta flugvél sem hefur flogið lengst (ef tími gefst) (ef tími gefst)SS
 * Hægt að birta vinsælasta áfangastaðinn (sér klasi?)
