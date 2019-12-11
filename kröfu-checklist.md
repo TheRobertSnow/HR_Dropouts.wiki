@@ -28,7 +28,7 @@
 
 ## B kröfur
 
-* Hægt að skrá inn nýja flugvél
+* ~~Hægt að skrá inn nýja flugvél~~
 * ~~Hvert flug verður að fá einkvæmt flugnúmer~~
 * ~~Hverjum áfangastað er gefið tveggja stafa tala, s.s. NAXXY og svo er hvert flug til þess áfangastaðar frá Íslandi á hverjum degi númerað í næstu lausu slétta tölu stærri eða jafnt og 0, s.s. NAXX0. svo er hvert flug til þess áfangastaðar~~
 * ~~Aldrei mega tvö flug frá Íslandi hafa sama brottfarartíma~~
