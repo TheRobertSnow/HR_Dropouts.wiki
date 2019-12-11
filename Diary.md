@@ -291,4 +291,11 @@ _10/12/2019 08:30_ - Alexander- Klára update worker!
 _10/12/2019 11:00_ - Arnar - Búa til checklist yfir kröfum rétt fyrir storminn ☃️.   
 _10/12/2019 12:50_ - Daníel - Öll virkni virk, smá fínpússun eftir, en allar a og b kröfur tengdar Flight og FlightRoute uppfylltar.  
 _10/12/2019 12:52_ - Daníel - STORM INCOMING, TIME TO GO HOME AND WATCH A CHRISTMAS MOVIE WITH SNACKS, Danni out.  
-_10/12/2019 19:43_ - Róbert - Fer í að vinna í create voyage.   
+_10/12/2019 19:43_ - Róbert - Fer í að vinna í create voyage.  
+
+**Samantekt:**
+* 🎵 Þegar stormur, þegar stormur stríður geisar allt um kring. 🎵 
+
+## 11. Des
+**Markmið dagsins:**
+* _11/12/2019 08:14_ - Róbert - Held áfram með create voyage. 
