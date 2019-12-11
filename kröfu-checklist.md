@@ -11,7 +11,7 @@
 * ~~Hægt að skrá inn vinnuferð án starfsmannaupplýsinga~~
 * ~~Hægt að bæta starfsmönnum við vinnuferð~~
 * Hægt að afrita skráningu á vinnuferð fyrir sama áfangastað og tíma yfir á marga daga sem gerast með reglulegu millibili
-* Hægt að lista starfsmenn sem eru ekki að vinna ákveðin dag
+* ~~Hægt að lista starfsmenn sem eru ekki að vinna ákveðin dag~~
 * ~~Hægt að lista starfsmenn sem eru að vinna ákveðin dag og til hvaða áfangastaðar þeir eru að fara~~
 * Hægt að birta prentvænt vinnuyfirlit sem sýnir alla vinnuferðir starfsmannsins í ákveðinni viku
 * ~~Hægt að breyta upplýsingum starfsmanna~~
@@ -23,7 +23,7 @@
 * ~~Hægt að lista upplýsingar um ákveðinn starfsmann~~
 * ~~Breytingar vistast jafnóðum en ekki bara eftir skipunum notanda~~
 
-17/22 A kröfur 👍   
+18/22 A kröfur 👍   
 
 ## B kröfur
 
