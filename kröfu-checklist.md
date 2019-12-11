@@ -14,7 +14,7 @@
 * Hægt að lista starfsmenn sem eru ekki að vinna ákveðin dag
 * Hægt að lista starfsmenn sem eru að vinna ákveðin dag og til hvaða áfangastaðar þeir eru að fara
 * Hægt að birta prentvænt vinnuyfirlit sem sýnir alla vinnuferðir starfsmannsins í ákveðinni viku
-* Hægt að breyta upplýsingum starfsmanna
+* ~~Hægt að breyta upplýsingum starfsmanna~~
 * ~~Ekki hægt að breyta nafni og kennitölu starfsmanns~~
 * Hægt að lista allar vinnuferðir á ákveðnum degi og gefa til kynna hvort að þær séu fullmannaðar eða ekki
 * Lista allar vinnuferðir í ákveðinni viku og gefa til kynna hvort að þær séu fullmannaðar eða ekki
