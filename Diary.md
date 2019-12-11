@@ -311,4 +311,4 @@ _11/12/2019 14:00_ - Bergur, Alexander - fixa errorana sem Arnar finnur.
 _11/12/2019 15:00_ - Daníel, Róbert - create voyage orðið virkt á eftir að error checka allt saman.  
 _11/12/2019 15:01_ - Daníel - Hjálpa Alla með Workers, available og unavailable.  
 _11/12/2019 15:00_ - Arnar - Byrja í add crew í vinnuferð.  
-_11/12/2019 21:19_ - Daníel - Worker dæmið tilbúið og A kröfur orðnar einni eða 2 færri \( ﾟヮﾟ)/.  
+_11/12/2019 21:19_ - Daníel - Worker dæmið tilbúið og A kröfur orðnar einni eða 2 færri 👍.  
