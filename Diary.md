@@ -298,4 +298,5 @@ _10/12/2019 19:43_ - Róbert - Fer í að vinna í create voyage.
 
 ## 11. Des
 **Markmið dagsins:**
-* _11/12/2019 08:14_ - Róbert - Held áfram með create voyage. 
+_11/12/2019 08:14_ - Róbert - Held áfram með create voyage. 
+_11/12/2019 09:44_ - Bergur - Ákveða hvað ég geri út frá Akröfum.  
