@@ -1,6 +1,6 @@
 ## A Kröfur
 
-* Ferðastjórar geta skráð inn vinnuferðir/flugferðir
+* ~~Ferðastjórar geta skráð inn vinnuferðir/flugferðir~~
 * ~~Hægt að bæta við nýjum starfsmanni~~
 * ~~Hægt að skrá tengilið fyrir áfangastað~~
 * ~~Hægt að breyta tengilið fyrir hvern áfangastað~~
@@ -24,7 +24,7 @@
 * ~~Hægt að lista upplýsingar um ákveðinn starfsmann~~
 * ~~Breytingar vistast jafnóðum en ekki bara eftir skipunum notanda~~
 
-12/23 A kröfur 👍   
+13/23 A kröfur 👍   
 
 ## B kröfur
 
