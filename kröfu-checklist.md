@@ -34,7 +34,7 @@
 * ~~Aldrei mega tvö flug frá Íslandi hafa sama brottfarartíma~~
 * ~~Format flugnúmers verður að vera NA og svo 3 tölustafir, t.d. NA123~~
 * ~~Hægt að bæta við flugvélategund í skráningu flugmanna~~
-* Hægt að sýna alla flugmenn sem hafa leyfi á ákveðnar flugvélar
+* ~~Hægt að sýna alla flugmenn sem hafa leyfi á ákveðnar flugvélar~~
 * Flugmenn geta bara haft leyfi til þess að fljúga eina flugvélategund í einu
 * Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir 
 * Vinnuferð þarf að samanstanda af tveimur flugferðum og skal hvert flug vera skráð með sitthvort
