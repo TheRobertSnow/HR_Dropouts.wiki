@@ -8,7 +8,7 @@
 * ~~Hægt að lista alla áfangastaði~~
 * Ekki hægt að skrá starfsmann í fleiri en eina vinnuferð á sama degi
 * Verða að vera a.m.k. tveir flugmenn og a.m.k. einn flugþjónn í hverri vinnuferð, þar af skal einn þeirra að vera flugstjóri, og amk. einn flugþjón, þar af skal einn vera yfirflugþjónn
-* Hægt að skrá inn vinnuferð án starfsmannaupplýsinga
+* ~~Hægt að skrá inn vinnuferð án starfsmannaupplýsinga~~
 * Hægt að bæta starfsmönnum við vinnuferð
 * Hægt að afrita skráningu á vinnuferð fyrir sama áfangastað og tíma yfir á marga daga sem gerast með reglulegu millibili
 * Hægt að lista starfsmenn sem eru ekki að vinna ákveðin dag
@@ -17,14 +17,13 @@
 * ~~Hægt að breyta upplýsingum starfsmanna~~
 * ~~Ekki hægt að breyta nafni og kennitölu starfsmanns~~
 * Hægt að lista allar vinnuferðir á ákveðnum degi og gefa til kynna hvort að þær séu fullmannaðar eða ekki
-* Lista allar vinnuferðir í ákveðinni viku og gefa til kynna hvort að þær séu fullmannaðar eða ekki
 * ~~Hægt að lista alla starfsmenn~~
 * ~~Hægt að lista alla flugmenn~~
 * ~~Hægt að lista alla flugþjóna~~
 * ~~Hægt að lista upplýsingar um ákveðinn starfsmann~~
 * ~~Breytingar vistast jafnóðum en ekki bara eftir skipunum notanda~~
 
-13/23 A kröfur 👍   
+14/22 A kröfur 👍   
 
 ## B kröfur
 
