@@ -24,7 +24,7 @@
 * ~~Hægt að lista upplýsingar um ákveðinn starfsmann~~
 * ~~Breytingar vistast jafnóðum en ekki bara eftir skipunum notanda~~
 
-18/23 A kröfur 👍   
+19/23 A kröfur 👍   
 
 ## B kröfur
 
@@ -35,8 +35,8 @@
 * ~~Format flugnúmers verður að vera NA og svo 3 tölustafir, t.d. NA123~~
 * ~~Hægt að bæta við flugvélategund í skráningu flugmanna~~
 * ~~Hægt að sýna alla flugmenn sem hafa leyfi á ákveðnar flugvélar~~
-* Flugmenn geta bara haft leyfi til þess að fljúga eina flugvélategund í einu
-* Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir 
+* ~~Flugmenn geta bara haft leyfi til þess að fljúga eina flugvélategund í einu~~
+* ~~Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir~~ 
 * ~~Vinnuferð þarf að samanstanda af tveimur flugferðum og skal hvert flug vera skráð með sitthvoru flugnúmeri~~
 * ~~Hægt að lista flugnúmer beggja flugferða í vinnuferð~~
 * Hægt að sýna alla flugmenn raðað eftir flugvélategund
@@ -48,7 +48,7 @@
    3. Flugnúmer flugferðar ef hún er í loftinu.
    4. Nafn, týpu og sætafjölda.
 
-8/17 B kröfur 🔥 
+10/17 B kröfur 🔥 
 ## C Kröfur
 * Birta flugvél sem hefur flogið lengst (ef tími gefst) (ef tími gefst)SS
 * Hægt að birta vinsælasta áfangastaðinn (sér klasi?)
