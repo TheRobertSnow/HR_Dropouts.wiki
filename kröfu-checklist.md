@@ -30,18 +30,18 @@
 
 * ~~Hægt að skrá inn nýja flugvél~~
 * ~~Hvert flug verður að fá einkvæmt flugnúmer~~
-* ~~Hverjum áfangastað er gefið tveggja stafa tala, s.s. NAXXY og svo er hvert flug til þess áfangastaðar frá Íslandi á hverjum degi númerað í næstu lausu slétta tölu stærri eða jafnt og 0, s.s. NAXX0. svo er hvert flug til þess áfangastaðar~~
-* ~~Aldrei mega tvö flug frá Íslandi hafa sama brottfarartíma~~
+* Hverjum áfangastað er gefið tveggja stafa tala, s.s. NAXXY og svo er hvert flug til þess áfangastaðar frá Íslandi á hverjum degi númerað í næstu lausu slétta tölu stærri eða jafnt og 0, s.s. NAXX0. svo er hvert flug til þess áfangastaðar  
+* Aldrei mega tvö flug frá Íslandi hafa sama brottfarartíma
 * ~~Format flugnúmers verður að vera NA og svo 3 tölustafir, t.d. NA123~~
 * ~~Hægt að bæta við flugvélategund í skráningu flugmanna~~
 * ~~Hægt að sýna alla flugmenn sem hafa leyfi á ákveðnar flugvélar~~
 * ~~Flugmenn geta bara haft leyfi til þess að fljúga eina flugvélategund í einu~~
 * ~~Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir~~ 
 * ~~Vinnuferð þarf að samanstanda af tveimur flugferðum og skal hvert flug vera skráð með sitthvoru flugnúmeri~~
-* ~~Hægt að lista flugnúmer beggja flugferða í vinnuferð~~
-* ~~Hægt að sýna alla flugmenn raðað eftir flugvélategund~~
+* Hægt að lista flugnúmer beggja flugferða í vinnuferð
+* Hægt að sýna alla flugmenn raðað eftir flugvélategund
 * ~~Hægt að breyta nafni og/eða neyðarsímanúmeri tengiliðar~~
-* Hægt að sýna stöðuna á vinnuferð miðað við dags. og tíma núna. T.d. ferð gæti verið a) lokið, b) lent ytra, c) í loftinu eða d) ekki hafin
+* ~~Hægt að sýna stöðuna á vinnuferð miðað við dags. og tíma núna. T.d. ferð gæti verið a) lokið, b) lent ytra, c) í loftinu eða d) ekki hafin~~
 * Lista allar flugvélar flugfélagsins og sýna stöðu þeirra miðað við ákveðna dags. og tíma. Það sem sýna ætti er:
    1. Dags. og tíma þegar flugvél er aftur laus ef hún er í notkun.
    2. Nafn áfangastaðar ef hún er í notkun.
