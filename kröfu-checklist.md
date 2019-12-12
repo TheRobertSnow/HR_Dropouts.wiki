@@ -6,7 +6,7 @@
 * ~~Hægt að breyta tengilið fyrir hvern áfangastað~~
 * ~~Hægt að bæta við nýjum áfangastað~~
 * ~~Hægt að lista alla áfangastaði~~
-* ~~Ekki hægt að skrá starfsmann í fleiri en eina vinnuferð á sama degi~~ Veit reyndar ekki með hvort þetta er checkað í create voyage...
+* Ekki hægt að skrá starfsmann í fleiri en eina vinnuferð á sama degi Veit reyndar ekki með hvort þetta er checkað í create voyage...
 * Verða að vera a.m.k. tveir flugmenn og a.m.k. einn flugþjónn í hverri vinnuferð, þar af skal einn þeirra að vera flugstjóri, og amk. einn flugþjón, þar af skal einn vera yfirflugþjónn
 * ~~Hægt að skrá inn vinnuferð án starfsmannaupplýsinga~~
 * ~~Hægt að bæta starfsmönnum við vinnuferð~~
