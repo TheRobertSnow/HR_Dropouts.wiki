@@ -49,10 +49,13 @@
    4. Nafn, týpu og sætafjölda.
 
 13/15 B kröfur 🔥 
+  
 ## C Kröfur
 * Birta flugvél sem hefur flogið lengst (ef tími gefst) (ef tími gefst)SS
 * Hægt að birta vinsælasta áfangastaðinn (sér klasi?)
 * Hægt að birta flugvélategundir og hve margir flugmenn eru með réttindi á viðkomandi tegund (ef tími gefst)
 * Skrá flugvél sem bilaða og/eða í viðhaldi (ef tími gefst)
-* ...
+* Hægt að eyða starfsmönnum úr vinnuferð
+* Flug uppfæra stöður sínar sjálfkrafa
+* Voyage uppfæra stöður sínar sjálfkrafa
 
