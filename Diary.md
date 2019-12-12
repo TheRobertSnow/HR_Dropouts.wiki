@@ -314,7 +314,13 @@ _11/12/2019 15:00_ - Arnar - Byrja í add crew í vinnuferð.
 _11/12/2019 21:19_ - Daníel - Worker dæmið tilbúið og A kröfur orðnar einni eða 2 færri 👍.  
 
 
+## 12. Des
 ## 11. Des
+**Markmið dagsins:**  
+* Klára Voyage.
+
 
 _12/12/2019 11:00_ - Bergur - Finna bögga og bögg FIxA 👍 
-_12/12/2019 11:15_ - Arnar - sjá til að create voyage fylgji kröfum
+_12/12/2019 11:15_ - Arnar - sjá til að create voyage fylgji kröfum  
+_12/12/2019 10:00_ - Alexander - Byrja á worker in week og breyta format á notkunartilvikum  
+
