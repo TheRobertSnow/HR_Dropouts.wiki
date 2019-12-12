@@ -10,7 +10,7 @@
 * Verða að vera a.m.k. tveir flugmenn og a.m.k. einn flugþjónn í hverri vinnuferð, þar af skal einn þeirra að vera flugstjóri, og amk. einn flugþjón, þar af skal einn vera yfirflugþjónn
 * ~~Hægt að skrá inn vinnuferð án starfsmannaupplýsinga~~
 * ~~Hægt að bæta starfsmönnum við vinnuferð~~
-* Hægt að afrita skráningu á vinnuferð fyrir sama áfangastað og tíma yfir á marga daga sem gerast með reglulegu millibili
+* ~~Hægt að afrita skráningu á vinnuferð fyrir sama áfangastað og tíma yfir á marga daga sem gerast með reglulegu millibili~~
 * ~~Hægt að lista starfsmenn sem eru ekki að vinna ákveðin dag~~
 * ~~Hægt að lista starfsmenn sem eru að vinna ákveðin dag og til hvaða áfangastaðar þeir eru að fara~~
 * Hægt að birta prentvænt vinnuyfirlit sem sýnir alla vinnuferðir starfsmannsins í ákveðinni viku
