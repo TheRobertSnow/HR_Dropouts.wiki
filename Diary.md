@@ -312,3 +312,8 @@ _11/12/2019 15:00_ - Daníel, Róbert - create voyage orðið virkt á eftir að
 _11/12/2019 15:01_ - Daníel - Hjálpa Alla með Workers, available og unavailable.  
 _11/12/2019 15:00_ - Arnar - Byrja í add crew í vinnuferð.  
 _11/12/2019 21:19_ - Daníel - Worker dæmið tilbúið og A kröfur orðnar einni eða 2 færri 👍.  
+
+
+## 11. Des
+
+_12/12/2019 11:00_ - Bergur - Finna bögga og bögg FIxA 👍 
