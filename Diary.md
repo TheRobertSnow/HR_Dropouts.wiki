@@ -317,3 +317,4 @@ _11/12/2019 21:19_ - Daníel - Worker dæmið tilbúið og A kröfur orðnar ein
 ## 11. Des
 
 _12/12/2019 11:00_ - Bergur - Finna bögga og bögg FIxA 👍 
+_12/12/2019 11:15_ - Arnar - sjá til að create voyage fylgji kröfum
