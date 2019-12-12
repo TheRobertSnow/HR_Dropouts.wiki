@@ -39,7 +39,7 @@
 * ~~Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir~~ 
 * ~~Vinnuferð þarf að samanstanda af tveimur flugferðum og skal hvert flug vera skráð með sitthvoru flugnúmeri~~
 * ~~Hægt að lista flugnúmer beggja flugferða í vinnuferð~~
-* Hægt að sýna alla flugmenn raðað eftir flugvélategund
+* ~~Hægt að sýna alla flugmenn raðað eftir flugvélategund~~
 * ~~Hægt að breyta nafni og/eða neyðarsímanúmeri tengiliðar~~
 * Hægt að sýna stöðuna á vinnuferð miðað við dags. og tíma núna. T.d. ferð gæti verið a) lokið, b) lent ytra, c) í loftinu eða d) ekki hafin
 * Lista allar flugvélar flugfélagsins og sýna stöðu þeirra miðað við ákveðna dags. og tíma. Það sem sýna ætti er:
