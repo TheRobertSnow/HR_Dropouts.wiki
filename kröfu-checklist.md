@@ -37,13 +37,11 @@
 * ~~Hægt að sýna alla flugmenn sem hafa leyfi á ákveðnar flugvélar~~
 * Flugmenn geta bara haft leyfi til þess að fljúga eina flugvélategund í einu
 * Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir 
-* Vinnuferð þarf að samanstanda af tveimur flugferðum og skal hvert flug vera skráð með sitthvort
-* Hægt að lista flugnúmer beggja flugferða í vinnuferð
-* Hægt að lista fjölda lausra sæti og lista sæti sem eru seld í vinnuferð
+* ~~Vinnuferð þarf að samanstanda af tveimur flugferðum og skal hvert flug vera skráð með sitthvoru flugnúmeri~~
+* ~~Hægt að lista flugnúmer beggja flugferða í vinnuferð~~
 * Hægt að sýna alla flugmenn raðað eftir flugvélategund
 * ~~Hægt að breyta nafni og/eða neyðarsímanúmeri tengiliðar~~
-* Hægt að sýna stöðuna á vinnuferð miðað við dags. og tíma núna. T.d. ferð gæti verið a) lokið, b)
-* lent ytra, c) í loftinu eða d) ekki hafin
+* Hægt að sýna stöðuna á vinnuferð miðað við dags. og tíma núna. T.d. ferð gæti verið a) lokið, b) lent ytra, c) í loftinu eða d) ekki hafin
 * Lista allar flugvélar flugfélagsins og sýna stöðu þeirra miðað við ákveðna dags. og tíma. Það sem sýna ætti er:
    1. Dags. og tíma þegar flugvél er aftur laus ef hún er í notkun.
    2. Nafn áfangastaðar ef hún er í notkun.
