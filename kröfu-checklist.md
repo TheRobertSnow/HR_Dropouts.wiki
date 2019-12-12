@@ -17,13 +17,14 @@
 * ~~Hægt að breyta upplýsingum starfsmanna~~
 * ~~Ekki hægt að breyta nafni og kennitölu starfsmanns~~
 * Hægt að lista allar vinnuferðir á ákveðnum degi og gefa til kynna hvort að þær séu fullmannaðar eða ekki
+* Hægt að lista allar vinnuferðir í ákveðinni viku og gefa til kynna hvort að þær séu fullmannaðar eða ekki
 * ~~Hægt að lista alla starfsmenn~~
 * ~~Hægt að lista alla flugmenn~~
 * ~~Hægt að lista alla flugþjóna~~
 * ~~Hægt að lista upplýsingar um ákveðinn starfsmann~~
 * ~~Breytingar vistast jafnóðum en ekki bara eftir skipunum notanda~~
 
-18/22 A kröfur 👍   
+18/23 A kröfur 👍   
 
 ## B kröfur
 
