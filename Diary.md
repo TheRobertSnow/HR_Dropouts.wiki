@@ -319,9 +319,10 @@ _11/12/2019 21:19_ - Daníel - Worker dæmið tilbúið og A kröfur orðnar ein
 **Markmið dagsins:**  
 * Klára Voyage.
 
-
+_12/12/2019 8:08_ - Róbert - Fer að vinna í duplicate voyage  
 _12/12/2019 11:00_ - Bergur - Finna bögga og bögg FIxA 👍 
 _12/12/2019 11:15_ - Arnar - sjá til að create voyage fylgji kröfum  
 _12/12/2019 10:00_ - Alexander - Byrja á worker in week og breyta format á notkunartilvikum  
+_12/12/2019 14:26_ - Róbert - Klára duplicate voyage
 _12/12/2019 15:50_ - Arnar - Vinna í B kröfunni 'Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir'   
 
