@@ -360,4 +360,6 @@ _13/12/2019 15:00_ - Arnar - Vinna í skýrslu 2.0
 _13/12/2019 16:30_ - Arnar - Happy path v2.0 fyrir skýrslu svo áframhald í UI testing og skýrslu  
 _13/12/2019 17:00_ - Bergur, Róbert - Byrja að vinna í kynningarmyndbandi  
 _13/12/2019 17:45_ - Arnar, Daníel - Áframhald í að reyna eyðileggja UI og laga errors sem við finnum.  
+_13/12/2019 20:30_ - Bergur, Robért - edita vidjó  
+
 
