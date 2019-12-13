@@ -353,8 +353,9 @@ _13/12/2019 01:45_ - Alexander - Uppfæra og fínpússa skýrslu.
 _13/12/2019 08:05_ - Arnar - Reyna crasha og gefa vitaus input í UI til að finna villur, laga ef þær finnast.  
 _13/12/2019 10:10_ - Daníel - Halda áfram vinnu við update menu.  
 _13/12/2019 11:00_ - Arnar, Daníel - Fengum að sníkja kakó frá Verkfræðinemum ☕️    
-_13/12/2019 11:00_ - Alexander, Róbert - Vinna í klasariti
-_13/12/2019 13:00_ - Alexander - Uppfæra og fínpússa kröfulista og notkunartilvik
+_13/12/2019 11:00_ - Alexander, Róbert - Vinna í klasariti  
+_13/12/2019 13:00_ - Alexander - Uppfæra og fínpússa kröfulista og notkunartilvik  
 _13/12/2019 11:30_ - Bergur - Reyna að crasha eh í createmenu og laga svo  
-_13/12/2019 15:00_ - Vinna í skýrslu 2.0  
+_13/12/2019 15:00_ - Arnar - Vinna í skýrslu 2.0  
+_13/12/2019 16:30_ - Arnar - Happy path v2.0 fyrir skýrslu svo áframhald í UI testing og skýrslu  
 
