@@ -345,4 +345,5 @@ _13/12/2019 01:45_ - Alexander - Uppfæra og fínpússa skýrslu.
 _13/12/2019 08:05_ - Arnar - Reyna crasha og gefa vitaus input í UI til að finna villur, laga ef þær finnast.  
 _13/12/2019 10:10_ - Daníel - Halda áfram vinnu við update menu.  
 _13/12/2019 11:00_ - Arnar, Daníel - Fengum að sníkja kakó frá Verkfræðinemum ☕️   
+_13/12/2019 11:30_ - Bergur - Reyna að crasha eh í createmenu og laga svo  
 
