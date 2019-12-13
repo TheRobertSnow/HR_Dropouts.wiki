@@ -356,4 +356,5 @@ _13/12/2019 11:00_ - Arnar, Daníel - Fengum að sníkja kakó frá Verkfræðin
 _13/12/2019 11:00_ - Alexander, Róbert - Vinna í klasariti
 _13/12/2019 13:00_ - Alexander - Uppfæra og fínpússa kröfulista og notkunartilvik
 _13/12/2019 11:30_ - Bergur - Reyna að crasha eh í createmenu og laga svo  
+_13/12/2019 15:00_ - Vinna í skýrslu 2.0  
 
