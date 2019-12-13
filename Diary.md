@@ -338,6 +338,7 @@ _12/12/2019 23:50_ - Alexander - Gera input check í view
 * Flest föll input chekkuð  
 
 ## 13. Des  
-_13/12/2019 01:45_ - Alexander- Uppfæra og fínpússa skýrslu  
+_13/12/2019 01:45_ - Alexander - Uppfæra og fínpússa skýrslu  
+_13/12/2019 08:05_ - Arnar - Reyna crasha og gefa vitaus input í UI til að finna villur, laga ef þær finnast  
 
 
