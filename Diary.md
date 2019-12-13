@@ -319,7 +319,6 @@ _11/12/2019 21:19_ - Daníel - Worker dæmið tilbúið og A kröfur orðnar ein
 
 
 ## 12. Des
-## 11. Des
 **Markmið dagsins:**  
 * Klára Voyage.
 * Klára allar A-kröfur
@@ -337,4 +336,8 @@ _12/12/2019 23:50_ - Alexander - Gera input check í view
 **Samantekt:**
 * A-kröfur kláraðar og flestar b kröfurnar, allir dauðir.
 * Flest föll input chekkuð  
+
+## 13. Des  
+_13/12/2019 01:45_ - Alexander- Uppfæra og fínpússa skýrslu  
+
 
