@@ -325,20 +325,24 @@ _11/12/2019 21:19_ - Daníel - Worker dæmið tilbúið og A kröfur orðnar ein
 * Klára meirihlutann af B-kröfum
 * Gera input check í föllunum
 
-_12/12/2019 8:08_ - Róbert - Fer að vinna í duplicate voyage  
-_12/12/2019 11:00_ - Bergur - Finna bögga og bögg FIxA 👍 
-_12/12/2019 11:15_ - Arnar - sjá til að create voyage fylgji kröfum  
-_12/12/2019 10:00_ - Alexander - Byrja á worker in week og breyta format á notkunartilvikum  
-_12/12/2019 14:26_ - Róbert - Klára duplicate voyage
-_12/12/2019 15:50_ - Arnar - Vinna í B kröfunni 'Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir'  
-_12/12/2019 23:50_ - Alexander - Gera input check í view
+_12/12/2019 8:08_ - Róbert - Fer að vinna í duplicate voyage.  
+_12/12/2019 8:15_ - Daníel - Vinna í automatic flight status update.  
+_12/12/2019 11:00_ - Bergur - Finna bögga og bögg FIxA 👍.  
+_12/12/2019 11:15_ - Arnar - sjá til að create voyage fylgji kröfum.  
+_12/12/2019 10:00_ - Alexander - Byrja á worker in week og breyta format á notkunartilvikum.  
+_12/12/2019 14:26_ - Róbert - Klára duplicate voyage. 
+_12/12/2019 14:30_ - Daníel - Vinna í að betrumbæta kóða og laga spacing.   
+_12/12/2019 15:50_ - Arnar - Vinna í B kröfunni 'Ekki er hægt að skrá flugmann á vél sem að hann hefur ekki réttindi fyrir.  
+_12/12/2019 22:30_ - Daníel - Gera input check í update og laga navigation.  
+_12/12/2019 23:50_ - Alexander - Gera input check í view.  
 
 **Samantekt:**
 * A-kröfur kláraðar og flestar b kröfurnar, allir dauðir.
 * Flest föll input chekkuð  
 
 ## 13. Des  
-_13/12/2019 01:45_ - Alexander - Uppfæra og fínpússa skýrslu  
-_13/12/2019 08:05_ - Arnar - Reyna crasha og gefa vitaus input í UI til að finna villur, laga ef þær finnast  
+_13/12/2019 01:45_ - Alexander - Uppfæra og fínpússa skýrslu.  
+_13/12/2019 08:05_ - Arnar - Reyna crasha og gefa vitaus input í UI til að finna villur, laga ef þær finnast.  
+_13/12/2019 10:10_ - Daníel - Halda áfram vinnu við update menu.  
 
 
